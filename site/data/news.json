@@ -1,157 +1,157 @@
 {
  "ok": true,
- "generated_utc": "2026-11-25T14:07:29Z",
- "window_start_utc": "2026-11-24T21:00:00Z",
- "window_end_utc": "2026-11-25T14:00:00Z",
+ "generated_utc": "2026-11-30T14:07:30Z",
+ "window_start_utc": "2026-11-27T18:00:00Z",
+ "window_end_utc": "2026-11-30T14:00:00Z",
  "brief": {
   "source": "Investor's Business Daily",
-  "title": "Stock Market Today: Dow Dives On Surprise Inflation Data; Nvidia, Anthropic Plunge (Live Coverage)",
-  "link": "https://finance.yahoo.com/m/90407e46-3b17-34e8-8c82-527bf00b63e4/stock-market-today%3A-dow-dives.html?.tsrc=rss",
-  "published_utc": "2026-11-25T13:54:31Z",
-  "time_london": "1:54pm",
+  "title": "Stock Market Today: Tech Futures Rally But Nvidia Slides Ahead Of Jensen Huang Testimony (Live Coverage)",
+  "link": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-tech.html?.tsrc=rss",
+  "published_utc": "2026-11-30T13:55:29Z",
+  "time_london": "1:55pm",
   "kind": "market_wrap"
  },
  "items": [
   {
-   "source": "Investor's Business Daily",
-   "title": "PCE Inflation Overshoots As Fed Fears Worsen AI-Stock Volatility (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/b30124ad-742e-3a7a-9720-272c18c9df53/pce-inflation-overshoots-as.html?.tsrc=rss",
-   "published_utc": "2026-11-25T13:55:35Z",
-   "time_london": "1:55pm",
-   "impact": 3,
+   "source": "Nasdaq",
+   "title": "Micron Is Down 46% From Its Peak. History Says This Is What Happens Next.",
+   "link": "https://www.nasdaq.com/articles/micron-down-46-its-peak-history-says-what-happens-next",
+   "published_utc": "2026-11-30T13:53:01Z",
+   "time_london": "1:53pm",
+   "impact": 1,
    "cluster": 1
   },
   {
    "source": "Nasdaq",
-   "title": "U.S. Weekly Jobless Claims Fall Much More Than Expected",
-   "link": "https://www.nasdaq.com/articles/us-weekly-jobless-claims-fall-much-more-expected",
-   "published_utc": "2026-11-25T13:48:29Z",
-   "time_london": "1:48pm",
-   "impact": 3,
+   "title": "Nvidia Has Fallen 40% Before. Here's What Happened in the Next 12 Months.",
+   "link": "https://www.nasdaq.com/articles/nvidia-has-fallen-40-heres-what-happened-next-12-months",
+   "published_utc": "2026-11-30T13:47:01Z",
+   "time_london": "1:47pm",
+   "impact": 1,
    "cluster": 1
   },
   {
-   "source": "Nasdaq",
-   "title": "U.S. PCE Price Index Rises 0.3% In October, In Line With Estimates",
-   "link": "https://www.nasdaq.com/articles/us-pce-price-index-rises-03-october-line-estimates",
-   "published_utc": "2026-11-25T13:44:17Z",
-   "time_london": "1:44pm",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
-   "source": "MarketWatch",
-   "title": "Third-quarter GDP already looked great. Now it looks even better.",
-   "link": "https://www.marketwatch.com/story/third-quarter-gdp-already-looked-great-now-it-looks-even-better-12057da5?mod=mw_rss_topstories",
-   "published_utc": "2026-11-25T13:41:00Z",
-   "time_london": "1:41pm",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
-   "source": "MarketWatch",
-   "title": "Inflation gets worse. Now the Fed no choice but to raise U.S. interest rates.",
-   "link": "https://www.marketwatch.com/story/inflation-gets-worse-now-the-fed-no-choice-but-to-raise-u-s-interest-rates-8b0c2c1f?mod=mw_rss_topstories",
-   "published_utc": "2026-11-25T13:34:00Z",
-   "time_london": "1:34pm",
-   "impact": 3,
-   "cluster": 2
-  },
-  {
-   "source": "MarketWatch",
-   "title": "U.S. proposes fresh tariffs on China, others as Trump doubles down on his favorite trade weapon",
-   "link": "https://www.marketwatch.com/story/u-s-proposes-fresh-tariffs-on-china-others-as-trump-doubles-down-on-his-favorite-trade-weapon-cd9a1df9?mod=mw_rss_topstories",
-   "published_utc": "2026-11-25T13:30:00Z",
-   "time_london": "1:30pm",
+   "source": "CNBC",
+   "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+   "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+   "published_utc": "2026-11-30T13:35:59Z",
+   "time_london": "1:35pm",
    "impact": 2,
    "cluster": 1
   },
   {
-   "source": "Investing",
-   "title": "Nvidia, chipmakers slide premarket; Dell falls despite upbeat outlook",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-chipmakers-slide-premarket-dell-131630827.html?.tsrc=rss",
-   "published_utc": "2026-11-25T13:16:30Z",
-   "time_london": "1:16pm",
-   "impact": 3,
+   "source": "Nasdaq",
+   "title": "The Dot-Com Bubble Burst 26 Years Ago. Here's What AI Investors Can Learn From It Today.",
+   "link": "https://www.nasdaq.com/articles/dot-com-bubble-burst-26-years-ago-heres-what-ai-investors-can-learn-it-today",
+   "published_utc": "2026-11-30T13:35:02Z",
+   "time_london": "1:35pm",
+   "impact": 1,
+   "cluster": 1
+  },
+  {
+   "source": "Nasdaq",
+   "title": "Nvidia Has Plunged 37% From its Peak. Here's What Warren Buffett's Investing History Suggests You Should Do.",
+   "link": "https://www.nasdaq.com/articles/nvidia-has-plunged-37-its-peak-heres-what-warren-buffetts-investing-history-suggests-you",
+   "published_utc": "2026-11-30T13:35:02Z",
+   "time_london": "1:35pm",
+   "impact": 1,
    "cluster": 1
   },
   {
    "source": "Investing",
-   "title": "Treasury yields fall in bull steepening as growth fears drive haven demand ahead of PCE data",
-   "link": "https://finance.yahoo.com/markets/options/articles/treasury-yields-fall-bull-steepening-125743015.html?.tsrc=rss",
-   "published_utc": "2026-11-25T12:57:43Z",
-   "time_london": "12:57pm",
-   "impact": 3,
+   "title": "CoreWeave seeks $4.3 billion loan to finance GPU infrastructure for Meta contract",
+   "link": "https://finance.yahoo.com/technology/ai/articles/coreweave-seeks-4-3-billion-132322211.html?.tsrc=rss",
+   "published_utc": "2026-11-30T13:23:22Z",
+   "time_london": "1:23pm",
+   "impact": 2,
+   "cluster": 3
+  },
+  {
+   "source": "Bloomberg",
+   "title": "CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta",
+   "link": "https://finance.yahoo.com/technology/ai/articles/coreweave-kicks-off-sale-4-131011926.html?.tsrc=rss",
+   "published_utc": "2026-11-30T13:10:11Z",
+   "time_london": "1:10pm",
+   "impact": 1,
    "cluster": 1
   },
   {
    "source": "Yahoo Finance",
-   "title": "US Semiconductor Stocks Extend Losses as AI Investment Concerns, Tariff Risks and Rate Expectations Weigh on Markets",
-   "link": "https://investorshub.advfn.com/market-news/article/40697/us-semiconductor-stocks-extend-losses-as-ai-investment-concerns-tariff-risks-and-rate-expectations-weigh-on-markets?.tsrc=rss",
-   "published_utc": "2026-11-25T11:34:27Z",
-   "time_london": "11:34am",
+   "title": "SpaceX and Tesla Could Reach All-Stock Merger Agreement by Year-End, WSJ Reports",
+   "link": "https://investorshub.advfn.com/market-news/article/40846/spacex-and-tesla-could-reach-all-stock-merger-agreement-by-year-end-wsj-reports?.tsrc=rss",
+   "published_utc": "2026-11-30T11:19:10Z",
+   "time_london": "11:19am",
+   "impact": 3,
+   "cluster": 7
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Meta Avoids EU Fine With Plan to Simplify User Complaint Process",
+   "link": "https://finance.yahoo.com/technology/ai/articles/meta-avoids-eu-fine-plan-110331605.html?.tsrc=rss",
+   "published_utc": "2026-11-30T11:03:31Z",
+   "time_london": "11:03am",
    "impact": 3,
    "cluster": 1
   },
   {
-   "source": "Investing",
-   "title": "AI jitters spark \"wild\" stock moves; PCE data ahead - what\u2019s moving markets",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ai-jitters-spark-wild-stock-093356972.html?.tsrc=rss",
-   "published_utc": "2026-11-25T09:33:56Z",
-   "time_london": "9:33am",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
-   "source": "Yahoo Finance",
-   "title": "Tesla's $3.5 trillion merger talks have a surprising catch",
-   "link": "https://www.thestreet.com/investing/teslas-3-5-trillion-merger-talks-have-a-surprising-catch?.tsrc=rss",
-   "published_utc": "2026-11-25T03:33:00Z",
-   "time_london": "3:33am",
+   "source": "Bloomberg",
+   "title": "Morgan Stanley\u2019s Wilson Says Buy Stocks Before Fed Risks Clear",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-wilson-says-buy-094625148.html?.tsrc=rss",
+   "published_utc": "2026-11-30T09:46:25Z",
+   "time_london": "9:46am",
    "impact": 3,
    "cluster": 1
   },
   {
    "source": "CNBC",
-   "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-   "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-   "published_utc": "2026-11-24T21:13:39Z",
-   "time_london": "9:13pm",
+   "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+   "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+   "published_utc": "2026-11-29T17:03:00Z",
+   "time_london": "5:03pm",
    "impact": 2,
-   "cluster": 6
+   "cluster": 2
+  },
+  {
+   "source": "MarketWatch",
+   "title": "A stock-market bottom may be forming. The Fed remains a wild card.",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=edd115cc-c3e9-45cf-885e-0687fd1b5b9d&mod=mw_rss_bulletins",
+   "published_utc": "2026-11-29T14:08:58Z",
+   "time_london": "2:08pm",
+   "impact": 3,
+   "cluster": 1
   }
  ],
  "split": {
   "stories": {
-   "n": 38,
-   "bars3": 10,
+   "n": 32,
+   "bars3": 4,
    "bars2": 3,
    "bars1": 25,
-   "pct3": 26,
-   "pct2": 8,
-   "pct1": 66
+   "pct3": 12,
+   "pct2": 9,
+   "pct1": 78
   },
   "listed": {
    "n": 12,
-   "bars3": 10,
-   "bars2": 2,
-   "bars1": 0,
-   "pct3": 83,
-   "pct2": 17,
-   "pct1": 0
+   "bars3": 4,
+   "bars2": 3,
+   "bars1": 5,
+   "pct3": 33,
+   "pct2": 25,
+   "pct1": 42
   },
   "note": "non-wrap items only: market wraps and movers roundups are excluded"
  },
  "stats": {
-  "fetched": 438,
-  "in_window": 211,
+  "fetched": 435,
+  "in_window": 249,
   "wraps": {
-   "market_wrap": 12,
-   "movers_roundup": 0
+   "market_wrap": 10,
+   "movers_roundup": 1
   },
   "relevant": 44,
-  "blocked_publisher": 50,
-  "clustered": 6
+  "blocked_publisher": 77,
+  "clustered": 12
  },
  "feeds_ok": 23,
  "feeds_total": 23,
