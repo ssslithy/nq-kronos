@@ -1,157 +1,157 @@
 {
  "ok": true,
- "generated_utc": "2026-11-30T14:07:30Z",
- "window_start_utc": "2026-11-27T18:00:00Z",
- "window_end_utc": "2026-11-30T14:00:00Z",
+ "generated_utc": "2026-12-03T15:46:35Z",
+ "window_start_utc": "2026-12-02T21:00:00Z",
+ "window_end_utc": "2026-12-03T14:00:00Z",
  "brief": {
-  "source": "Investor's Business Daily",
-  "title": "Stock Market Today: Tech Futures Rally But Nvidia Slides Ahead Of Jensen Huang Testimony (Live Coverage)",
-  "link": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-tech.html?.tsrc=rss",
-  "published_utc": "2026-11-30T13:55:29Z",
-  "time_london": "1:55pm",
+  "source": "MT Newswires",
+  "title": "Stocks Down Pre-Bell as Traders Await Nvidia CEO's Senate Testimony",
+  "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-down-pre-bell-traders-123446719.html?.tsrc=rss",
+  "published_utc": "2026-12-03T12:34:46Z",
+  "time_london": "12:34pm",
   "kind": "market_wrap"
  },
  "items": [
   {
-   "source": "Nasdaq",
-   "title": "Micron Is Down 46% From Its Peak. History Says This Is What Happens Next.",
-   "link": "https://www.nasdaq.com/articles/micron-down-46-its-peak-history-says-what-happens-next",
-   "published_utc": "2026-11-30T13:53:01Z",
-   "time_london": "1:53pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "Nasdaq",
-   "title": "Nvidia Has Fallen 40% Before. Here's What Happened in the Next 12 Months.",
-   "link": "https://www.nasdaq.com/articles/nvidia-has-fallen-40-heres-what-happened-next-12-months",
-   "published_utc": "2026-11-30T13:47:01Z",
-   "time_london": "1:47pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "CNBC",
-   "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-   "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-   "published_utc": "2026-11-30T13:35:59Z",
-   "time_london": "1:35pm",
-   "impact": 2,
-   "cluster": 1
-  },
-  {
-   "source": "Nasdaq",
-   "title": "The Dot-Com Bubble Burst 26 Years Ago. Here's What AI Investors Can Learn From It Today.",
-   "link": "https://www.nasdaq.com/articles/dot-com-bubble-burst-26-years-ago-heres-what-ai-investors-can-learn-it-today",
-   "published_utc": "2026-11-30T13:35:02Z",
-   "time_london": "1:35pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "Nasdaq",
-   "title": "Nvidia Has Plunged 37% From its Peak. Here's What Warren Buffett's Investing History Suggests You Should Do.",
-   "link": "https://www.nasdaq.com/articles/nvidia-has-plunged-37-its-peak-heres-what-warren-buffetts-investing-history-suggests-you",
-   "published_utc": "2026-11-30T13:35:02Z",
-   "time_london": "1:35pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
    "source": "Investing",
-   "title": "CoreWeave seeks $4.3 billion loan to finance GPU infrastructure for Meta contract",
-   "link": "https://finance.yahoo.com/technology/ai/articles/coreweave-seeks-4-3-billion-132322211.html?.tsrc=rss",
-   "published_utc": "2026-11-30T13:23:22Z",
-   "time_london": "1:23pm",
-   "impact": 2,
-   "cluster": 3
-  },
-  {
-   "source": "Bloomberg",
-   "title": "CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta",
-   "link": "https://finance.yahoo.com/technology/ai/articles/coreweave-kicks-off-sale-4-131011926.html?.tsrc=rss",
-   "published_utc": "2026-11-30T13:10:11Z",
-   "time_london": "1:10pm",
+   "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-shuffles-chip-ratings-micron-135916467.html?.tsrc=rss",
+   "published_utc": "2026-12-03T13:59:16Z",
+   "time_london": "1:59pm",
    "impact": 1,
    "cluster": 1
   },
   {
    "source": "Yahoo Finance",
-   "title": "SpaceX and Tesla Could Reach All-Stock Merger Agreement by Year-End, WSJ Reports",
-   "link": "https://investorshub.advfn.com/market-news/article/40846/spacex-and-tesla-could-reach-all-stock-merger-agreement-by-year-end-wsj-reports?.tsrc=rss",
-   "published_utc": "2026-11-30T11:19:10Z",
-   "time_london": "11:19am",
-   "impact": 3,
-   "cluster": 7
+   "title": "Jeff Bezos is Brokering Deals Between Amazon and Blue Origin",
+   "link": "https://app.moby.co/home/news/news-jeff-bezos-is-brokering-deals-between-amazon-and-blue-origin?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "published_utc": "2026-12-03T13:58:23Z",
+   "time_london": "1:58pm",
+   "impact": 1,
+   "cluster": 1
   },
   {
-   "source": "Bloomberg",
-   "title": "Meta Avoids EU Fine With Plan to Simplify User Complaint Process",
-   "link": "https://finance.yahoo.com/technology/ai/articles/meta-avoids-eu-fine-plan-110331605.html?.tsrc=rss",
-   "published_utc": "2026-11-30T11:03:31Z",
-   "time_london": "11:03am",
+   "source": "MarketWatch",
+   "title": "November's jobs report could be key for the Fed's next interest-rate decision",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b238233f-d305-48cb-bd4f-13c2307f0f20&mod=mw_rss_bulletins",
+   "published_utc": "2026-12-03T13:57:29Z",
+   "time_london": "1:57pm",
    "impact": 3,
    "cluster": 1
   },
   {
-   "source": "Bloomberg",
-   "title": "Morgan Stanley\u2019s Wilson Says Buy Stocks Before Fed Risks Clear",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-wilson-says-buy-094625148.html?.tsrc=rss",
-   "published_utc": "2026-11-30T09:46:25Z",
-   "time_london": "9:46am",
+   "source": "MT Newswires",
+   "title": "Update: Market Chatter: Meta Nearing Deal to Rent AI Chips from Google-Blackstone Venture",
+   "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-meta-nearing-deal-134320555.html?.tsrc=rss",
+   "published_utc": "2026-12-03T13:43:20Z",
+   "time_london": "1:43pm",
+   "impact": 2,
+   "cluster": 1
+  },
+  {
+   "source": "Nasdaq",
+   "title": "Unveiling Lululemon (LULU) Q3 Outlook: Wall Street Estimates for Key Metrics",
+   "link": "https://www.nasdaq.com/articles/unveiling-lululemon-lulu-q3-outlook-wall-street-estimates-key-metrics",
+   "published_utc": "2026-12-03T13:15:16Z",
+   "time_london": "1:15pm",
+   "impact": 1,
+   "cluster": 1
+  },
+  {
+   "source": "Nasdaq",
+   "title": "Synopsys (SNPS) Q4 Earnings Preview: What You Should Know Beyond the Headline Estimates",
+   "link": "https://www.nasdaq.com/articles/synopsys-snps-q4-earnings-preview-what-you-should-know-beyond-headline-estimates",
+   "published_utc": "2026-12-03T13:15:14Z",
+   "time_london": "1:15pm",
+   "impact": 1,
+   "cluster": 1
+  },
+  {
+   "source": "MT Newswires",
+   "title": "Market Chatter: ASML's China Exports at Risk as Dutch Lawmakers Oppose US Bill",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-asml-apos-china-112726181.html?.tsrc=rss",
+   "published_utc": "2026-12-03T11:27:26Z",
+   "time_london": "11:27am",
    "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "Wall Street Futures Decline Ahead of Nvidia Senate Hearing as Salesforce Falls on Weak Outlook: Dow Jones, S&P, Nasdaq",
+   "link": "https://investorshub.advfn.com/market-news/article/41142/wall-street-futures-decline-ahead-of-nvidia-senate-hearing-as-salesforce-falls-on-weak-outlook-dow-jones-sp-nasdaq?.tsrc=rss",
+   "published_utc": "2026-12-03T10:22:22Z",
+   "time_london": "10:22am",
+   "impact": 2,
    "cluster": 1
   },
   {
    "source": "CNBC",
-   "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-   "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-   "published_utc": "2026-11-29T17:03:00Z",
-   "time_london": "5:03pm",
-   "impact": 2,
+   "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+   "link": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+   "published_utc": "2026-12-02T23:16:55Z",
+   "time_london": "11:16pm",
+   "impact": 1,
    "cluster": 2
   },
   {
-   "source": "MarketWatch",
-   "title": "A stock-market bottom may be forming. The Fed remains a wild card.",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=edd115cc-c3e9-45cf-885e-0687fd1b5b9d&mod=mw_rss_bulletins",
-   "published_utc": "2026-11-29T14:08:58Z",
-   "time_london": "2:08pm",
+   "source": "CNBC",
+   "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+   "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+   "published_utc": "2026-12-02T22:41:51Z",
+   "time_london": "10:41pm",
    "impact": 3,
+   "cluster": 4
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Salesforce\u2019s stock sinks as earnings stoke Wall Street\u2019s fears about AI growth",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e12f7304-73c5-4f99-899d-dc9a078a42f9&mod=mw_rss_bulletins",
+   "published_utc": "2026-12-02T21:37:53Z",
+   "time_london": "9:37pm",
+   "impact": 1,
+   "cluster": 1
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "Cisco Layoffs: What to Know About CSCO Stock Amid a Fresh Wave of Job Cuts",
+   "link": "https://www.barchart.com/story/news/9108709/cisco-layoffs-what-to-know-about-csco-stock-amid-a-fresh-wave-of-job-cuts?.tsrc=rss",
+   "published_utc": "2026-12-02T21:37:00Z",
+   "time_london": "9:37pm",
+   "impact": 2,
    "cluster": 1
   }
  ],
  "split": {
   "stories": {
-   "n": 32,
-   "bars3": 4,
+   "n": 25,
+   "bars3": 3,
    "bars2": 3,
-   "bars1": 25,
+   "bars1": 19,
    "pct3": 12,
-   "pct2": 9,
-   "pct1": 78
+   "pct2": 12,
+   "pct1": 76
   },
   "listed": {
    "n": 12,
-   "bars3": 4,
+   "bars3": 3,
    "bars2": 3,
-   "bars1": 5,
-   "pct3": 33,
+   "bars1": 6,
+   "pct3": 25,
    "pct2": 25,
-   "pct1": 42
+   "pct1": 50
   },
   "note": "non-wrap items only: market wraps and movers roundups are excluded"
  },
  "stats": {
-  "fetched": 435,
-  "in_window": 249,
+  "fetched": 424,
+  "in_window": 129,
   "wraps": {
-   "market_wrap": 10,
+   "market_wrap": 2,
    "movers_roundup": 1
   },
-  "relevant": 44,
-  "blocked_publisher": 77,
-  "clustered": 12
+  "relevant": 29,
+  "blocked_publisher": 29,
+  "clustered": 4
  },
  "feeds_ok": 23,
  "feeds_total": 23,

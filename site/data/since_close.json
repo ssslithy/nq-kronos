@@ -1,34 +1,34 @@
 {
  "ok": true,
- "generated_utc": "2026-11-30T14:07:30Z",
- "origin_utc": "2026-11-30T13:00:00Z",
- "window_start_utc": "2026-11-27T18:00:00Z",
- "window_end_utc": "2026-11-30T14:00:00Z",
- "window_label": "Since US close \u00b7 Fri 6pm \u2013 Mon 2pm",
+ "generated_utc": "2026-12-03T15:46:35Z",
+ "origin_utc": "2026-12-03T13:00:00Z",
+ "window_start_utc": "2026-12-02T21:00:00Z",
+ "window_end_utc": "2026-12-03T14:00:00Z",
+ "window_label": "Since US close \u00b7 Wed 9pm \u2013 Thu 2pm",
  "cells": [
   {
    "label": "Oil",
    "ticker": "CL=F",
    "unit": "pct",
-   "value": 1.86,
-   "from": 82.82,
-   "to": 84.36
+   "value": -2.54,
+   "from": 87.44,
+   "to": 85.22
   },
   {
    "label": "VIX",
    "ticker": "^VIX",
    "unit": "pts",
-   "value": -0.42,
-   "from": 24.17,
-   "to": 23.75
+   "value": 1.92,
+   "from": 18.33,
+   "to": 20.25
   },
   {
    "label": "Dollar",
    "ticker": "DX-Y.NYB",
    "unit": "pct",
-   "value": 0.34,
-   "from": 104.014,
-   "to": 104.37
+   "value": 0.18,
+   "from": 104.843,
+   "to": 105.035
   }
  ],
  "errors": null,
