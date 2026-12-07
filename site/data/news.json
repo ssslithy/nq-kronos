@@ -1,157 +1,157 @@
 {
  "ok": true,
- "generated_utc": "2026-12-04T14:07:31Z",
- "window_start_utc": "2026-12-03T21:00:00Z",
- "window_end_utc": "2026-12-04T14:00:00Z",
+ "generated_utc": "2026-12-07T14:07:29Z",
+ "window_start_utc": "2026-12-04T21:00:00Z",
+ "window_end_utc": "2026-12-07T14:00:00Z",
  "brief": {
   "source": "Investor's Business Daily",
-  "title": "Stock Market Today: Dow Rises, Nasdaq Tumbles Amid Jobs Report Stunner; OpenAI News Hits Anthropic, Nvidia (Live Coverage)",
-  "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow.html?.tsrc=rss",
-  "published_utc": "2026-12-04T13:59:10Z",
-  "time_london": "1:59pm",
+  "title": "Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage)",
+  "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-flat%2C.html?.tsrc=rss",
+  "published_utc": "2026-12-07T13:50:07Z",
+  "time_london": "1:50pm",
   "kind": "market_wrap"
  },
  "items": [
   {
-   "source": "Yahoo Finance",
-   "title": "Anthropic stock to join Nasdaq-100 on Dec. 21",
-   "link": "https://finance.yahoo.com/markets/article/anthropic-stock-to-join-nasdaq-100-on-dec-21-135413339.html?.tsrc=rss",
-   "published_utc": "2026-12-04T13:54:13Z",
-   "time_london": "1:54pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
    "source": "Investor's Business Daily",
-   "title": "Tesla Readies China FSD Launch While Elon Musk Addresses Hardware 3 Gap",
-   "link": "https://finance.yahoo.com/m/26f08cf3-9f7c-3b9d-a23c-6f87cbd6d3e0/tesla-readies-china-fsd.html?.tsrc=rss",
-   "published_utc": "2026-12-04T13:48:52Z",
-   "time_london": "1:48pm",
-   "impact": 2,
+   "title": "Cybersecurity Stocks Buck Nasdaq Sell-Off But IT Budget Questions Loom",
+   "link": "https://finance.yahoo.com/m/7a3137ee-51de-3852-b7c5-e42dd6f00a42/cybersecurity-stocks-buck.html?.tsrc=rss",
+   "published_utc": "2026-12-07T13:57:08Z",
+   "time_london": "1:57pm",
+   "impact": 1,
    "cluster": 1
   },
   {
    "source": "Investing",
-   "title": "Trade Desk jumps 8% as YouTube considers opening ad inventory to third parties",
-   "link": "https://finance.yahoo.com/media-advertising/articles/trade-desk-jumps-8-youtube-134227334.html?.tsrc=rss",
-   "published_utc": "2026-12-04T13:42:27Z",
-   "time_london": "1:42pm",
+   "title": "Amazon stands out as the best all-weather consumer stock",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-stands-best-weather-consumer-132901985.html?.tsrc=rss",
+   "published_utc": "2026-12-07T13:29:01Z",
+   "time_london": "1:29pm",
    "impact": 1,
    "cluster": 1
   },
   {
-   "source": "MarketWatch",
-   "title": "Jobs report: U.S. employment sees first decline in four months",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4edea666-90a4-45b8-b081-b94ebd6c9a37&mod=mw_rss_bulletins",
-   "published_utc": "2026-12-04T13:33:28Z",
-   "time_london": "1:33pm",
-   "impact": 3,
+   "source": "Yahoo Finance",
+   "title": "Nvidia leads chip stocks lower as Micron gets a downgrade",
+   "link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html?.tsrc=rss",
+   "published_utc": "2026-12-07T13:28:23Z",
+   "time_london": "1:28pm",
+   "impact": 2,
    "cluster": 1
   },
   {
-   "source": "Yahoo Finance",
-   "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
-   "link": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html?.tsrc=rss",
-   "published_utc": "2026-12-04T13:28:09Z",
+   "source": "Nasdaq",
+   "title": "Google Wants to Know You \"Extremely Well.\" That's Alphabet's Biggest Moat in the AI Agent Race.",
+   "link": "https://www.nasdaq.com/articles/google-wants-know-you-extremely-well-thats-alphabets-biggest-moat-ai-agent-race",
+   "published_utc": "2026-12-07T13:28:02Z",
    "time_london": "1:28pm",
    "impact": 1,
    "cluster": 1
   },
   {
    "source": "MarketWatch",
-   "title": "The all-important November jobs report is moments away",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ef9786b9-7000-453b-a3c9-2fd0739e548f&mod=mw_rss_bulletins",
-   "published_utc": "2026-12-04T13:01:09Z",
-   "time_london": "1:01pm",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
-   "source": "MT Newswires",
-   "title": "Equity Futures Mostly Down as Media Report on OpenAI Dents AI Sentiment; Key Jobs Report on Deck",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/equity-futures-mostly-down-media-124517373.html?.tsrc=rss",
-   "published_utc": "2026-12-04T12:45:17Z",
-   "time_london": "12:45pm",
+   "title": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
+   "link": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories",
+   "published_utc": "2026-12-07T12:31:00Z",
+   "time_london": "12:31pm",
    "impact": 3,
    "cluster": 1
   },
   {
    "source": "MarketWatch",
-   "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI\u2019s finances",
-   "link": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
-   "published_utc": "2026-12-04T12:28:00Z",
-   "time_london": "12:28pm",
-   "impact": 1,
-   "cluster": 1
+   "title": "Tesla\u2019s stock slides as SpaceX merger talks are called off",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=688aed83-aa92-4d13-85d2-6d7999f8d33b&mod=mw_rss_bulletins",
+   "published_utc": "2026-12-07T12:16:57Z",
+   "time_london": "12:16pm",
+   "impact": 3,
+   "cluster": 11
   },
   {
    "source": "MT Newswires",
-   "title": "Update: Market Chatter: ASML Reduces Planned Job Cuts at Dutch Tech Unit",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-asml-reduces-planned-094016380.html?.tsrc=rss",
-   "published_utc": "2026-12-04T09:40:16Z",
-   "time_london": "9:40am",
+   "title": "Market Chatter: Alphabet's Wing and DoorDash Expand Drone Delivery Partnership to More US Cities",
+   "link": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-wing-115640455.html?.tsrc=rss",
+   "published_utc": "2026-12-07T11:56:40Z",
+   "time_london": "11:56am",
    "impact": 2,
    "cluster": 1
   },
   {
    "source": "CNBC",
-   "title": "Amazon\u2019s open-weight AI debut, Nvidia\u2019s Nemotron update mark U.S. bid to attract developers",
-   "link": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
-   "published_utc": "2026-12-03T23:53:46Z",
-   "time_london": "11:53pm",
-   "impact": 2,
-   "cluster": 1
-  },
-  {
-   "source": "CNBC",
-   "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-   "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-   "published_utc": "2026-12-03T21:37:14Z",
-   "time_london": "9:37pm",
+   "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+   "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+   "published_utc": "2026-12-06T20:23:06Z",
+   "time_london": "8:23pm",
    "impact": 3,
    "cluster": 2
   },
   {
+   "source": "Yahoo Finance",
+   "title": "The Microsoft Outage Just Gave Costco Stock a Major Boost. Here\u2019s Why COST Bulls Are Excited.",
+   "link": "https://www.barchart.com/story/news/9162515/the-microsoft-outage-just-gave-costco-stock-a-major-boost-heres-why-cost-bulls-are-excited?.tsrc=rss",
+   "published_utc": "2026-12-06T19:30:02Z",
+   "time_london": "7:30pm",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
    "source": "MarketWatch",
-   "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
-   "link": "https://www.marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a?mod=mw_rss_topstories",
-   "published_utc": "2026-12-03T21:36:08Z",
-   "time_london": "9:36pm",
+   "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9a82947e-6602-49a3-88a4-2354e4f8d739&mod=mw_rss_bulletins",
+   "published_utc": "2026-12-05T19:19:17Z",
+   "time_london": "7:19pm",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "CNBC",
+   "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+   "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+   "published_utc": "2026-12-05T00:09:30Z",
+   "time_london": "12:09am",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "CNBC",
+   "title": "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show",
+   "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+   "published_utc": "2026-12-04T22:49:55Z",
+   "time_london": "10:49pm",
    "impact": 3,
    "cluster": 4
   }
  ],
  "split": {
   "stories": {
-   "n": 38,
-   "bars3": 5,
-   "bars2": 3,
-   "bars1": 30,
-   "pct3": 13,
-   "pct2": 8,
-   "pct1": 79
+   "n": 33,
+   "bars3": 7,
+   "bars2": 2,
+   "bars1": 24,
+   "pct3": 21,
+   "pct2": 6,
+   "pct1": 73
   },
   "listed": {
    "n": 12,
-   "bars3": 5,
-   "bars2": 3,
-   "bars1": 4,
-   "pct3": 42,
-   "pct2": 25,
-   "pct1": 33
+   "bars3": 7,
+   "bars2": 2,
+   "bars1": 3,
+   "pct3": 58,
+   "pct2": 17,
+   "pct1": 25
   },
   "note": "non-wrap items only: market wraps and movers roundups are excluded"
  },
  "stats": {
   "fetched": 428,
-  "in_window": 220,
+  "in_window": 257,
   "wraps": {
-   "market_wrap": 8,
+   "market_wrap": 7,
    "movers_roundup": 1
   },
-  "relevant": 43,
-  "blocked_publisher": 46,
-  "clustered": 5
+  "relevant": 50,
+  "blocked_publisher": 66,
+  "clustered": 17
  },
  "feeds_ok": 23,
  "feeds_total": 23,
