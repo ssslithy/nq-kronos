@@ -1,15 +1,15 @@
 {
  "ok": true,
- "generated_utc": "2026-12-08T14:07:31Z",
- "origin_utc": "2026-12-08T13:00:00Z",
+ "generated_utc": "2026-12-09T14:07:37Z",
+ "origin_utc": "2026-12-09T13:00:00Z",
  "items": [
   {
    "time_utc": "2026-12-09T19:00:00Z",
    "kind": "FOMC",
    "name": "FOMC decision",
    "impact": 3,
-   "today": false,
-   "date_london": "Wed 9 Dec",
+   "today": true,
+   "date_london": "Today",
    "time_london": "7:00pm"
   },
   {

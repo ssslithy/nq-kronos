@@ -1,157 +1,157 @@
 {
  "ok": true,
- "generated_utc": "2026-12-08T14:07:31Z",
- "window_start_utc": "2026-12-07T21:00:00Z",
- "window_end_utc": "2026-12-08T14:00:00Z",
+ "generated_utc": "2026-12-09T14:07:37Z",
+ "window_start_utc": "2026-12-08T21:00:00Z",
+ "window_end_utc": "2026-12-09T14:00:00Z",
  "brief": {
-  "source": "Investor's Business Daily",
-  "title": "Stock Market Today: Tech Futures Bounce Ahead Of Fed Meet; Tesla Extends Losses (Live Coverage)",
-  "link": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-tech.html?.tsrc=rss",
-  "published_utc": "2026-12-08T13:54:01Z",
-  "time_london": "1:54pm",
+  "source": "Nasdaq",
+  "title": "Futures Pointing To Initial Pullback Ahead Of Fed Announcement",
+  "link": "https://www.nasdaq.com/articles/futures-pointing-initial-pullback-ahead-fed-announcement",
+  "published_utc": "2026-12-09T13:52:12Z",
+  "time_london": "1:52pm",
   "kind": "market_wrap"
  },
  "items": [
   {
-   "source": "Yahoo Finance",
-   "title": "Nvidia stock poised to snap 4-day losing streak as Trump defends company, chip sector rises",
-   "link": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html?.tsrc=rss",
-   "published_utc": "2026-12-08T13:38:34Z",
-   "time_london": "1:38pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
    "source": "MarketWatch",
-   "title": "The U.S. government has aggressively sought rare earths for AI and defense. It\u2019s reportedly now seeking copper.",
-   "link": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
-   "published_utc": "2026-12-08T13:28:00Z",
-   "time_london": "1:28pm",
-   "impact": 2,
-   "cluster": 1
-  },
-  {
-   "source": "Yahoo Finance",
-   "title": "Microsoft: Government should be able to block 'dangerous' AI models",
-   "link": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html?.tsrc=rss",
-   "published_utc": "2026-12-08T13:24:17Z",
-   "time_london": "1:24pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "Investor's Business Daily",
-   "title": "Tesla China Retail Sales Rebound 519% In November; Shares Continue To Tumble",
-   "link": "https://finance.yahoo.com/m/d975364f-d71b-377d-8ffa-f29a4fa27ef4/tesla-china-retail-sales.html?.tsrc=rss",
-   "published_utc": "2026-12-08T13:12:07Z",
-   "time_london": "1:12pm",
-   "impact": 1,
+   "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+   "link": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
+   "published_utc": "2026-12-09T13:44:00Z",
+   "time_london": "1:44pm",
+   "impact": 3,
    "cluster": 1
   },
   {
    "source": "Nasdaq",
-   "title": "Jensen Huang's Return to Nvidia Sparked the Crypto Market. Here's Why Bitcoin Is Crashing.",
-   "link": "https://www.nasdaq.com/articles/jensen-huangs-return-nvidia-sparked-crypto-market-heres-why-bitcoin-crashing",
-   "published_utc": "2026-12-08T13:10:01Z",
-   "time_london": "1:10pm",
-   "impact": 1,
+   "title": "Bay Street Likely To Open Somewhat Flat; BoC, Fed Rate Decisions In Focus",
+   "link": "https://www.nasdaq.com/articles/bay-street-likely-open-somewhat-flat-boc-fed-rate-decisions-focus",
+   "published_utc": "2026-12-09T13:28:22Z",
+   "time_london": "1:28pm",
+   "impact": 3,
    "cluster": 1
   },
   {
    "source": "Yahoo Finance",
-   "title": "The Federal Reserve could be the stock market's next big problem",
-   "link": "https://finance.yahoo.com/markets/article/the-federal-reserve-could-be-the-stock-markets-next-big-problem-125642145.html?.tsrc=rss",
-   "published_utc": "2026-12-08T12:56:42Z",
-   "time_london": "12:56pm",
+   "title": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
+   "link": "https://finance.yahoo.com/markets/article/microsofts-new-workplace-reality-give-1000-or-take-a-buyout-124944770.html?.tsrc=rss",
+   "published_utc": "2026-12-09T12:49:44Z",
+   "time_london": "12:49pm",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Why the Dow and S&P 500 are on \u2018death cross\u2019 watch on Fed decision day",
+   "link": "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e?mod=mw_rss_topstories",
+   "published_utc": "2026-12-09T12:27:00Z",
+   "time_london": "12:27pm",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "CNBC",
+   "title": "Fed's 'peak hawkishness' faces Trump's disapproval",
+   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-hawks-trump.html",
+   "published_utc": "2026-12-09T12:11:58Z",
+   "time_london": "12:11pm",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "MT Newswires",
+   "title": "Update: Meta Platforms Loses EU Court Challenge to Ban on Behavioral Advertising",
+   "link": "https://finance.yahoo.com/media-advertising/articles/meta-platforms-loses-eu-court-103012372.html?.tsrc=rss",
+   "published_utc": "2026-12-09T10:30:12Z",
+   "time_london": "10:30am",
    "impact": 3,
    "cluster": 1
   },
   {
    "source": "Barron's",
-   "title": "Micron Looks \u2018Eerily\u2019 Like Apple Before Its Stock Buybacks",
-   "link": "https://finance.yahoo.com/m/afd0e929-624e-30fe-a6cd-e918a48ca706/micron-looks-%E2%80%98eerily%E2%80%99-like.html?.tsrc=rss",
-   "published_utc": "2026-12-08T12:29:00Z",
-   "time_london": "12:29pm",
-   "impact": 2,
+   "title": "Stock Futures Slide as Fed Decision Looms Over the Market",
+   "link": "https://finance.yahoo.com/m/6aa1706a-7920-3b1c-9e48-1e41917efd97/stock-futures-slide-as-fed.html?.tsrc=rss",
+   "published_utc": "2026-12-09T09:32:36Z",
+   "time_london": "9:32am",
+   "impact": 3,
    "cluster": 1
   },
   {
-   "source": "CNBC",
-   "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
-   "published_utc": "2026-12-08T11:59:31Z",
-   "time_london": "11:59am",
-   "impact": 2,
+   "source": "Investing",
+   "title": "Nvidia 10-Q filing deadline; Fed decision ahead - what\u2019s moving markets",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html?.tsrc=rss",
+   "published_utc": "2026-12-09T09:31:55Z",
+   "time_london": "9:31am",
+   "impact": 3,
    "cluster": 1
-  },
-  {
-   "source": "CNBC",
-   "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-   "link": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
-   "published_utc": "2026-12-08T02:17:56Z",
-   "time_london": "2:17am",
-   "impact": 2,
-   "cluster": 1
-  },
-  {
-   "source": "CNBC",
-   "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-   "link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-   "published_utc": "2026-12-07T23:29:43Z",
-   "time_london": "11:29pm",
-   "impact": 2,
-   "cluster": 3
   },
   {
    "source": "MarketWatch",
-   "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d92c0160-89ef-4619-b49f-82fb2bdbe839&mod=mw_rss_bulletins",
-   "published_utc": "2026-12-07T23:10:36Z",
-   "time_london": "11:10pm",
-   "impact": 2,
+   "title": "Tesla\u2019s stock could fall another 26% after failed SpaceX merger, analyst says",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=647f7b12-f049-4a7b-a38a-7783db8b08aa&mod=mw_rss_bulletins",
+   "published_utc": "2026-12-08T23:18:50Z",
+   "time_london": "11:18pm",
+   "impact": 3,
+   "cluster": 5
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Investors are anxious ahead of Fed\u2019s interest-rate decision. Here's why.",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=6b1977d3-5c00-4658-81e1-62913734aed0&mod=mw_rss_bulletins",
+   "published_utc": "2026-12-08T22:30:48Z",
+   "time_london": "10:30pm",
+   "impact": 3,
    "cluster": 1
   },
   {
-   "source": "CNBC",
-   "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-   "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-   "published_utc": "2026-12-07T21:44:32Z",
-   "time_london": "9:44pm",
+   "source": "MarketWatch",
+   "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+   "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+   "published_utc": "2026-12-08T22:05:43Z",
+   "time_london": "10:05pm",
    "impact": 3,
-   "cluster": 6
+   "cluster": 5
+  },
+  {
+   "source": "AFP",
+   "title": "US stocks advance ahead of Fed decision",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
+   "published_utc": "2026-12-08T21:33:53Z",
+   "time_london": "9:33pm",
+   "impact": 3,
+   "cluster": 1
   }
  ],
  "split": {
   "stories": {
-   "n": 36,
-   "bars3": 2,
-   "bars2": 6,
-   "bars1": 28,
-   "pct3": 6,
-   "pct2": 17,
-   "pct1": 78
+   "n": 44,
+   "bars3": 12,
+   "bars2": 3,
+   "bars1": 29,
+   "pct3": 27,
+   "pct2": 7,
+   "pct1": 66
   },
   "listed": {
    "n": 12,
-   "bars3": 2,
-   "bars2": 6,
-   "bars1": 4,
-   "pct3": 17,
-   "pct2": 50,
-   "pct1": 33
+   "bars3": 12,
+   "bars2": 0,
+   "bars1": 0,
+   "pct3": 100,
+   "pct2": 0,
+   "pct1": 0
   },
   "note": "non-wrap items only: market wraps and movers roundups are excluded"
  },
  "stats": {
-  "fetched": 434,
-  "in_window": 211,
+  "fetched": 448,
+  "in_window": 219,
   "wraps": {
-   "market_wrap": 7,
+   "market_wrap": 9,
    "movers_roundup": 1
   },
-  "relevant": 43,
-  "blocked_publisher": 48,
-  "clustered": 7
+  "relevant": 53,
+  "blocked_publisher": 47,
+  "clustered": 9
  },
  "feeds_ok": 23,
  "feeds_total": 23,
