@@ -1,157 +1,157 @@
 {
  "ok": true,
- "generated_utc": "2026-12-09T14:07:37Z",
- "window_start_utc": "2026-12-08T21:00:00Z",
- "window_end_utc": "2026-12-09T14:00:00Z",
+ "generated_utc": "2026-12-16T14:07:33Z",
+ "window_start_utc": "2026-12-15T21:00:00Z",
+ "window_end_utc": "2026-12-16T14:00:00Z",
  "brief": {
-  "source": "Nasdaq",
-  "title": "Futures Pointing To Initial Pullback Ahead Of Fed Announcement",
-  "link": "https://www.nasdaq.com/articles/futures-pointing-initial-pullback-ahead-fed-announcement",
-  "published_utc": "2026-12-09T13:52:12Z",
-  "time_london": "1:52pm",
+  "source": "Investor's Business Daily",
+  "title": "Stock Market Today: Dow Wavers After Retail Report; Anthropic, Nvidia Rally (Live Coverage)",
+  "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow.html?.tsrc=rss",
+  "published_utc": "2026-12-16T13:45:38Z",
+  "time_london": "1:45pm",
   "kind": "market_wrap"
  },
  "items": [
   {
    "source": "MarketWatch",
-   "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-   "link": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
-   "published_utc": "2026-12-09T13:44:00Z",
-   "time_london": "1:44pm",
+   "title": "Plunging gas prices give shoppers a boost. Retail sales rose sharply in November.",
+   "link": "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories",
+   "published_utc": "2026-12-16T13:46:00Z",
+   "time_london": "1:46pm",
    "impact": 3,
    "cluster": 1
   },
   {
    "source": "Nasdaq",
-   "title": "Bay Street Likely To Open Somewhat Flat; BoC, Fed Rate Decisions In Focus",
-   "link": "https://www.nasdaq.com/articles/bay-street-likely-open-somewhat-flat-boc-fed-rate-decisions-focus",
-   "published_utc": "2026-12-09T13:28:22Z",
+   "title": "U.S. Retail Sales Virtually Unchanged In November",
+   "link": "https://www.nasdaq.com/articles/us-retail-sales-virtually-unchanged-november",
+   "published_utc": "2026-12-16T13:33:19Z",
+   "time_london": "1:33pm",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "iPhone users may qualify for part of $250m Siri settlement \u2014 but the deadline is days away",
+   "link": "https://www.independent.co.uk/tech/iphone-16-lawsuit-settlement-siri-apple-b3103853.html?.tsrc=rss",
+   "published_utc": "2026-12-16T13:29:55Z",
+   "time_london": "1:29pm",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "CNBC",
+   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+   "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "published_utc": "2026-12-16T13:28:10Z",
    "time_london": "1:28pm",
    "impact": 3,
    "cluster": 1
   },
   {
    "source": "Yahoo Finance",
-   "title": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
-   "link": "https://finance.yahoo.com/markets/article/microsofts-new-workplace-reality-give-1000-or-take-a-buyout-124944770.html?.tsrc=rss",
-   "published_utc": "2026-12-09T12:49:44Z",
-   "time_london": "12:49pm",
-   "impact": 3,
+   "title": "Nvidia Stock Caught Between Trump's China Chip Offer and Its Own Shipment Halt",
+   "link": "https://beincrypto.com/nvidia-stock-trump-china-chip-halt/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "published_utc": "2026-12-16T13:18:59Z",
+   "time_london": "1:18pm",
+   "impact": 2,
+   "cluster": 1
+  },
+  {
+   "source": "Nasdaq",
+   "title": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027",
+   "link": "https://www.nasdaq.com/articles/if-wall-street-right-nvidia-stock-will-be-worth-much-2027",
+   "published_utc": "2026-12-16T13:12:02Z",
+   "time_london": "1:12pm",
+   "impact": 1,
+   "cluster": 1
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "Anthropic stock climbs 4% even as states sue to halt advanced AI development",
+   "link": "https://finance.yahoo.com/technology/article/anthropic-stock-climbs-4-even-as-states-sue-to-halt-advanced-ai-development-130647566.html?.tsrc=rss",
+   "published_utc": "2026-12-16T13:06:47Z",
+   "time_london": "1:06pm",
+   "impact": 2,
    "cluster": 1
   },
   {
    "source": "MarketWatch",
-   "title": "Why the Dow and S&P 500 are on \u2018death cross\u2019 watch on Fed decision day",
-   "link": "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e?mod=mw_rss_topstories",
-   "published_utc": "2026-12-09T12:27:00Z",
-   "time_london": "12:27pm",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
-   "source": "CNBC",
-   "title": "Fed's 'peak hawkishness' faces Trump's disapproval",
-   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-hawks-trump.html",
-   "published_utc": "2026-12-09T12:11:58Z",
-   "time_london": "12:11pm",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
-   "source": "MT Newswires",
-   "title": "Update: Meta Platforms Loses EU Court Challenge to Ban on Behavioral Advertising",
-   "link": "https://finance.yahoo.com/media-advertising/articles/meta-platforms-loses-eu-court-103012372.html?.tsrc=rss",
-   "published_utc": "2026-12-09T10:30:12Z",
-   "time_london": "10:30am",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
-   "source": "Barron's",
-   "title": "Stock Futures Slide as Fed Decision Looms Over the Market",
-   "link": "https://finance.yahoo.com/m/6aa1706a-7920-3b1c-9e48-1e41917efd97/stock-futures-slide-as-fed.html?.tsrc=rss",
-   "published_utc": "2026-12-09T09:32:36Z",
-   "time_london": "9:32am",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
-   "source": "Investing",
-   "title": "Nvidia 10-Q filing deadline; Fed decision ahead - what\u2019s moving markets",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html?.tsrc=rss",
-   "published_utc": "2026-12-09T09:31:55Z",
-   "time_london": "9:31am",
-   "impact": 3,
+   "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+   "link": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
+   "published_utc": "2026-12-16T13:04:00Z",
+   "time_london": "1:04pm",
+   "impact": 1,
    "cluster": 1
   },
   {
    "source": "MarketWatch",
-   "title": "Tesla\u2019s stock could fall another 26% after failed SpaceX merger, analyst says",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=647f7b12-f049-4a7b-a38a-7783db8b08aa&mod=mw_rss_bulletins",
-   "published_utc": "2026-12-08T23:18:50Z",
-   "time_london": "11:18pm",
-   "impact": 3,
-   "cluster": 5
+   "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here\u2019s the possible danger to markets.",
+   "link": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
+   "published_utc": "2026-12-16T13:00:00Z",
+   "time_london": "1:00pm",
+   "impact": 1,
+   "cluster": 1
   },
   {
-   "source": "MarketWatch",
-   "title": "Investors are anxious ahead of Fed\u2019s interest-rate decision. Here's why.",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=6b1977d3-5c00-4658-81e1-62913734aed0&mod=mw_rss_bulletins",
-   "published_utc": "2026-12-08T22:30:48Z",
-   "time_london": "10:30pm",
+   "source": "Benzinga",
+   "title": "\u2018More Fake News\u2019: Elon Musk Fires Back at Tesla Cybercab Crash Coverage as Police Say Pickup Truck Driver Made Improper Turn",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/more-fake-news-elon-musk-111756616.html?.tsrc=rss",
+   "published_utc": "2026-12-16T11:17:56Z",
+   "time_london": "11:17am",
    "impact": 3,
    "cluster": 1
   },
   {
-   "source": "MarketWatch",
-   "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
-   "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-   "published_utc": "2026-12-08T22:05:43Z",
-   "time_london": "10:05pm",
-   "impact": 3,
-   "cluster": 5
+   "source": "Yahoo Finance",
+   "title": "Palantir and Zeta add Tealium data to expanded partnership",
+   "link": "https://www.verdict.co.uk/palantir-zeta-add-tealium-data/?.tsrc=rss",
+   "published_utc": "2026-12-16T10:16:24Z",
+   "time_london": "10:16am",
+   "impact": 2,
+   "cluster": 1
   },
   {
-   "source": "AFP",
-   "title": "US stocks advance ahead of Fed decision",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
-   "published_utc": "2026-12-08T21:33:53Z",
-   "time_london": "9:33pm",
+   "source": "Yahoo Finance",
+   "title": "Stocks Settle Lower on the Prospects of Higher Interest Rates",
+   "link": "https://www.barchart.com/story/news/9298987/stocks-settle-lower-on-the-prospects-of-higher-interest-rates?.tsrc=rss",
+   "published_utc": "2026-12-15T21:37:56Z",
+   "time_london": "9:37pm",
    "impact": 3,
    "cluster": 1
   }
  ],
  "split": {
   "stories": {
-   "n": 44,
-   "bars3": 12,
+   "n": 37,
+   "bars3": 6,
    "bars2": 3,
-   "bars1": 29,
-   "pct3": 27,
-   "pct2": 7,
-   "pct1": 66
+   "bars1": 28,
+   "pct3": 16,
+   "pct2": 8,
+   "pct1": 76
   },
   "listed": {
    "n": 12,
-   "bars3": 12,
-   "bars2": 0,
-   "bars1": 0,
-   "pct3": 100,
-   "pct2": 0,
-   "pct1": 0
+   "bars3": 6,
+   "bars2": 3,
+   "bars1": 3,
+   "pct3": 50,
+   "pct2": 25,
+   "pct1": 25
   },
   "note": "non-wrap items only: market wraps and movers roundups are excluded"
  },
  "stats": {
-  "fetched": 448,
-  "in_window": 219,
+  "fetched": 433,
+  "in_window": 191,
   "wraps": {
-   "market_wrap": 9,
+   "market_wrap": 7,
    "movers_roundup": 1
   },
-  "relevant": 53,
-  "blocked_publisher": 47,
-  "clustered": 9
+  "relevant": 38,
+  "blocked_publisher": 33,
+  "clustered": 1
  },
  "feeds_ok": 23,
  "feeds_total": 23,
