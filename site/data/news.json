@@ -1,157 +1,157 @@
 {
  "ok": true,
- "generated_utc": "2026-12-16T14:07:33Z",
- "window_start_utc": "2026-12-15T21:00:00Z",
- "window_end_utc": "2026-12-16T14:00:00Z",
+ "generated_utc": "2026-12-17T14:07:27Z",
+ "window_start_utc": "2026-12-16T21:00:00Z",
+ "window_end_utc": "2026-12-17T14:00:00Z",
  "brief": {
-  "source": "Investor's Business Daily",
-  "title": "Stock Market Today: Dow Wavers After Retail Report; Anthropic, Nvidia Rally (Live Coverage)",
-  "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow.html?.tsrc=rss",
-  "published_utc": "2026-12-16T13:45:38Z",
-  "time_london": "1:45pm",
+  "source": "Yahoo Finance",
+  "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",
+  "link": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html?.tsrc=rss",
+  "published_utc": "2026-12-17T13:36:46Z",
+  "time_london": "1:36pm",
   "kind": "market_wrap"
  },
  "items": [
   {
    "source": "MarketWatch",
-   "title": "Plunging gas prices give shoppers a boost. Retail sales rose sharply in November.",
-   "link": "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories",
-   "published_utc": "2026-12-16T13:46:00Z",
-   "time_london": "1:46pm",
+   "title": "Need to Know: What the Nvidia board knew and when it knew it",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7f855902-bce3-4148-98c1-25ab78d62ff2&mod=mw_rss_bulletins",
+   "published_utc": "2026-12-17T13:52:19Z",
+   "time_london": "1:52pm",
+   "impact": 1,
+   "cluster": 1
+  },
+  {
+   "source": "Nasdaq",
+   "title": "Philly Fed Index Unexpectedly Decreases In December",
+   "link": "https://www.nasdaq.com/articles/philly-fed-index-unexpectedly-decreases-december",
+   "published_utc": "2026-12-17T13:48:28Z",
+   "time_london": "1:48pm",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "Sergey Brin Is Deciding Which AI Projects Live or Die at Google: FT",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64242513/sergey-brin-google-ai-projects?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "published_utc": "2026-12-17T13:41:19Z",
+   "time_london": "1:41pm",
+   "impact": 1,
+   "cluster": 1
+  },
+  {
+   "source": "Nasdaq",
+   "title": "U.S. Weekly Jobless Claims Unexpectedly Fall To 181,000",
+   "link": "https://www.nasdaq.com/articles/us-weekly-jobless-claims-unexpectedly-fall-181000-0",
+   "published_utc": "2026-12-17T13:36:43Z",
+   "time_london": "1:36pm",
    "impact": 3,
    "cluster": 1
   },
   {
    "source": "Nasdaq",
-   "title": "U.S. Retail Sales Virtually Unchanged In November",
-   "link": "https://www.nasdaq.com/articles/us-retail-sales-virtually-unchanged-november",
-   "published_utc": "2026-12-16T13:33:19Z",
+   "title": "This Utility Is Raising Its Dividend 7% in 2027, Nearly Double the Pace of Others. The Reason Is Oracle and Google.",
+   "link": "https://www.nasdaq.com/articles/utility-raising-its-dividend-7-2027-nearly-double-pace-others-reason-oracle-and-google",
+   "published_utc": "2026-12-17T13:35:02Z",
+   "time_london": "1:35pm",
+   "impact": 1,
+   "cluster": 1
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "Amazon Expands 30-Minute Delivery to Over 300 Cities With Free Year-End Shipping for Some",
+   "link": "https://firstformoney.com/amazon-expands-30-minute-delivery-to-over-300-cities-with-free-year-end-shipping-for-some/?.tsrc=rss",
+   "published_utc": "2026-12-17T13:33:51Z",
    "time_london": "1:33pm",
-   "impact": 3,
+   "impact": 1,
    "cluster": 1
   },
   {
-   "source": "Yahoo Finance",
-   "title": "iPhone users may qualify for part of $250m Siri settlement \u2014 but the deadline is days away",
-   "link": "https://www.independent.co.uk/tech/iphone-16-lawsuit-settlement-siri-apple-b3103853.html?.tsrc=rss",
-   "published_utc": "2026-12-16T13:29:55Z",
+   "source": "Investing",
+   "title": "NVIDIA and Broadcom: two AI growth stocks compared",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-broadcom-two-ai-growth-132912051.html?.tsrc=rss",
+   "published_utc": "2026-12-17T13:29:12Z",
    "time_london": "1:29pm",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
-   "source": "CNBC",
-   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-   "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-   "published_utc": "2026-12-16T13:28:10Z",
-   "time_london": "1:28pm",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
-   "source": "Yahoo Finance",
-   "title": "Nvidia Stock Caught Between Trump's China Chip Offer and Its Own Shipment Halt",
-   "link": "https://beincrypto.com/nvidia-stock-trump-china-chip-halt/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "published_utc": "2026-12-16T13:18:59Z",
-   "time_london": "1:18pm",
-   "impact": 2,
+   "impact": 1,
    "cluster": 1
   },
   {
    "source": "Nasdaq",
-   "title": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027",
-   "link": "https://www.nasdaq.com/articles/if-wall-street-right-nvidia-stock-will-be-worth-much-2027",
-   "published_utc": "2026-12-16T13:12:02Z",
+   "title": "Here's the Biggest Supply Shortage SpaceX Needs to Worry About in 2027 (Hint: It's Not Chips or Power)",
+   "link": "https://www.nasdaq.com/articles/heres-biggest-supply-shortage-spacex-needs-worry-about-2027-hint-its-not-chips-or-power",
+   "published_utc": "2026-12-17T13:21:01Z",
+   "time_london": "1:21pm",
+   "impact": 1,
+   "cluster": 1
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "Musk disputes SpaceX chip report as Broadcom's top 5 customers drive half its sales",
+   "link": "https://finance.yahoo.com/technology/article/musk-disputes-spacex-chip-report-as-broadcoms-top-5-customers-drive-half-its-sales-131215034.html?.tsrc=rss",
+   "published_utc": "2026-12-17T13:12:15Z",
    "time_london": "1:12pm",
    "impact": 1,
    "cluster": 1
   },
   {
-   "source": "Yahoo Finance",
-   "title": "Anthropic stock climbs 4% even as states sue to halt advanced AI development",
-   "link": "https://finance.yahoo.com/technology/article/anthropic-stock-climbs-4-even-as-states-sue-to-halt-advanced-ai-development-130647566.html?.tsrc=rss",
-   "published_utc": "2026-12-16T13:06:47Z",
-   "time_london": "1:06pm",
-   "impact": 2,
-   "cluster": 1
-  },
-  {
-   "source": "MarketWatch",
-   "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
-   "link": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
-   "published_utc": "2026-12-16T13:04:00Z",
-   "time_london": "1:04pm",
+   "source": "CNBC",
+   "title": "New York City Council votes on delivery bill Amazon has fought for months",
+   "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "published_utc": "2026-12-17T12:54:45Z",
+   "time_london": "12:54pm",
    "impact": 1,
    "cluster": 1
   },
   {
-   "source": "MarketWatch",
-   "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here\u2019s the possible danger to markets.",
-   "link": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
-   "published_utc": "2026-12-16T13:00:00Z",
-   "time_london": "1:00pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "Benzinga",
-   "title": "\u2018More Fake News\u2019: Elon Musk Fires Back at Tesla Cybercab Crash Coverage as Police Say Pickup Truck Driver Made Improper Turn",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/more-fake-news-elon-musk-111756616.html?.tsrc=rss",
-   "published_utc": "2026-12-16T11:17:56Z",
-   "time_london": "11:17am",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
    "source": "Yahoo Finance",
-   "title": "Palantir and Zeta add Tealium data to expanded partnership",
-   "link": "https://www.verdict.co.uk/palantir-zeta-add-tealium-data/?.tsrc=rss",
-   "published_utc": "2026-12-16T10:16:24Z",
-   "time_london": "10:16am",
+   "title": "Apple and Micron agree $8.5bn deal for US-made memory chips",
+   "link": "https://www.verdict.co.uk/apple-micron-agree-8-5bn-deal/?.tsrc=rss",
+   "published_utc": "2026-12-17T12:52:17Z",
+   "time_london": "12:52pm",
    "impact": 2,
    "cluster": 1
   },
   {
-   "source": "Yahoo Finance",
-   "title": "Stocks Settle Lower on the Prospects of Higher Interest Rates",
-   "link": "https://www.barchart.com/story/news/9298987/stocks-settle-lower-on-the-prospects-of-higher-interest-rates?.tsrc=rss",
-   "published_utc": "2026-12-15T21:37:56Z",
-   "time_london": "9:37pm",
+   "source": "MT Newswires",
+   "title": "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
+   "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-spacex-anthropic-among-ai-081936961.html?.tsrc=rss",
+   "published_utc": "2026-12-17T08:19:36Z",
+   "time_london": "8:19am",
    "impact": 3,
    "cluster": 1
   }
  ],
  "split": {
   "stories": {
-   "n": 37,
-   "bars3": 6,
-   "bars2": 3,
-   "bars1": 28,
-   "pct3": 16,
-   "pct2": 8,
-   "pct1": 76
+   "n": 34,
+   "bars3": 3,
+   "bars2": 1,
+   "bars1": 30,
+   "pct3": 9,
+   "pct2": 3,
+   "pct1": 88
   },
   "listed": {
    "n": 12,
-   "bars3": 6,
-   "bars2": 3,
-   "bars1": 3,
-   "pct3": 50,
-   "pct2": 25,
-   "pct1": 25
+   "bars3": 3,
+   "bars2": 1,
+   "bars1": 8,
+   "pct3": 25,
+   "pct2": 8,
+   "pct1": 67
   },
   "note": "non-wrap items only: market wraps and movers roundups are excluded"
  },
  "stats": {
-  "fetched": 433,
-  "in_window": 191,
+  "fetched": 438,
+  "in_window": 205,
   "wraps": {
-   "market_wrap": 7,
+   "market_wrap": 12,
    "movers_roundup": 1
   },
   "relevant": 38,
-  "blocked_publisher": 33,
-  "clustered": 1
+  "blocked_publisher": 44,
+  "clustered": 4
  },
  "feeds_ok": 23,
  "feeds_total": 23,
