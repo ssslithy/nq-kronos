@@ -1,160 +1,163 @@
 {
  "ok": true,
- "generated_utc": "2026-12-17T14:07:27Z",
- "window_start_utc": "2026-12-16T21:00:00Z",
- "window_end_utc": "2026-12-17T14:00:00Z",
+ "generated_utc": "2026-12-18T14:07:40Z",
+ "window_start_utc": "2026-12-17T21:00:00Z",
+ "window_end_utc": "2026-12-18T14:00:00Z",
  "brief": {
   "source": "Yahoo Finance",
-  "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",
-  "link": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html?.tsrc=rss",
-  "published_utc": "2026-12-17T13:36:46Z",
-  "time_london": "1:36pm",
+  "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower",
+  "link": "https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1?.tsrc=rss",
+  "published_utc": "2026-12-18T13:15:00Z",
+  "time_london": "1:15pm",
   "kind": "market_wrap"
  },
  "items": [
   {
-   "source": "MarketWatch",
-   "title": "Need to Know: What the Nvidia board knew and when it knew it",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7f855902-bce3-4148-98c1-25ab78d62ff2&mod=mw_rss_bulletins",
-   "published_utc": "2026-12-17T13:52:19Z",
-   "time_london": "1:52pm",
+   "source": "CNBC",
+   "title": "Nvidia is making AI cloud providers police their customers\u2019 customers, documents show",
+   "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+   "published_utc": "2026-12-18T13:49:13Z",
+   "time_london": "1:49pm",
    "impact": 1,
    "cluster": 1
   },
   {
-   "source": "Nasdaq",
-   "title": "Philly Fed Index Unexpectedly Decreases In December",
-   "link": "https://www.nasdaq.com/articles/philly-fed-index-unexpectedly-decreases-december",
-   "published_utc": "2026-12-17T13:48:28Z",
-   "time_london": "1:48pm",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
-   "source": "Yahoo Finance",
-   "title": "Sergey Brin Is Deciding Which AI Projects Live or Die at Google: FT",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64242513/sergey-brin-google-ai-projects?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-   "published_utc": "2026-12-17T13:41:19Z",
-   "time_london": "1:41pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "Nasdaq",
-   "title": "U.S. Weekly Jobless Claims Unexpectedly Fall To 181,000",
-   "link": "https://www.nasdaq.com/articles/us-weekly-jobless-claims-unexpectedly-fall-181000-0",
-   "published_utc": "2026-12-17T13:36:43Z",
-   "time_london": "1:36pm",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
-   "source": "Nasdaq",
-   "title": "This Utility Is Raising Its Dividend 7% in 2027, Nearly Double the Pace of Others. The Reason Is Oracle and Google.",
-   "link": "https://www.nasdaq.com/articles/utility-raising-its-dividend-7-2027-nearly-double-pace-others-reason-oracle-and-google",
-   "published_utc": "2026-12-17T13:35:02Z",
-   "time_london": "1:35pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "Yahoo Finance",
-   "title": "Amazon Expands 30-Minute Delivery to Over 300 Cities With Free Year-End Shipping for Some",
-   "link": "https://firstformoney.com/amazon-expands-30-minute-delivery-to-over-300-cities-with-free-year-end-shipping-for-some/?.tsrc=rss",
-   "published_utc": "2026-12-17T13:33:51Z",
+   "source": "CNBC",
+   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
+   "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+   "published_utc": "2026-12-18T13:33:23Z",
    "time_london": "1:33pm",
    "impact": 1,
    "cluster": 1
   },
   {
    "source": "Investing",
-   "title": "NVIDIA and Broadcom: two AI growth stocks compared",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-broadcom-two-ai-growth-132912051.html?.tsrc=rss",
-   "published_utc": "2026-12-17T13:29:12Z",
-   "time_london": "1:29pm",
+   "title": "Citi cuts Microsoft target on near-term headwinds, says shares attractive for 2027",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/citi-cuts-microsoft-target-near-131514731.html?.tsrc=rss",
+   "published_utc": "2026-12-18T13:15:14Z",
+   "time_london": "1:15pm",
    "impact": 1,
    "cluster": 1
   },
   {
-   "source": "Nasdaq",
-   "title": "Here's the Biggest Supply Shortage SpaceX Needs to Worry About in 2027 (Hint: It's Not Chips or Power)",
-   "link": "https://www.nasdaq.com/articles/heres-biggest-supply-shortage-spacex-needs-worry-about-2027-hint-its-not-chips-or-power",
-   "published_utc": "2026-12-17T13:21:01Z",
-   "time_london": "1:21pm",
+   "source": "MT Newswires",
+   "title": "Market Chatter: Netflix, Amazon and Disney Face Potential EU Streaming Rule Changes Targeting UK Production Loophole",
+   "link": "https://finance.yahoo.com/media-advertising/articles/market-chatter-netflix-amazon-disney-125155941.html?.tsrc=rss",
+   "published_utc": "2026-12-18T12:51:55Z",
+   "time_london": "12:51pm",
    "impact": 1,
    "cluster": 1
   },
   {
    "source": "Yahoo Finance",
-   "title": "Musk disputes SpaceX chip report as Broadcom's top 5 customers drive half its sales",
-   "link": "https://finance.yahoo.com/technology/article/musk-disputes-spacex-chip-report-as-broadcoms-top-5-customers-drive-half-its-sales-131215034.html?.tsrc=rss",
-   "published_utc": "2026-12-17T13:12:15Z",
-   "time_london": "1:12pm",
+   "title": "Meta Loses High Court Challenge Against Ofcom Over Online Safety Act Fees and Penalties",
+   "link": "https://investorshub.advfn.com/market-news/article/42169/meta-loses-high-court-challenge-against-ofcom-over-online-safety-act-fees-and-penalties?.tsrc=rss",
+   "published_utc": "2026-12-18T12:51:22Z",
+   "time_london": "12:51pm",
+   "impact": 1,
+   "cluster": 2
+  },
+  {
+   "source": "CNBC",
+   "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
+   "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+   "published_utc": "2026-12-18T12:41:17Z",
+   "time_london": "12:41pm",
+   "impact": 1,
+   "cluster": 1
+  },
+  {
+   "source": "Barron's",
+   "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
+   "link": "https://finance.yahoo.com/m/1ac7f628-c74c-3eb9-afda-23c88476d978/tesla-cybercab-crash-is-a.html?.tsrc=rss",
+   "published_utc": "2026-12-18T12:18:00Z",
+   "time_london": "12:18pm",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "CNBC",
+   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "published_utc": "2026-12-18T12:10:24Z",
+   "time_london": "12:10pm",
    "impact": 1,
    "cluster": 1
   },
   {
    "source": "CNBC",
-   "title": "New York City Council votes on delivery bill Amazon has fought for months",
-   "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-   "published_utc": "2026-12-17T12:54:45Z",
-   "time_london": "12:54pm",
+   "title": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress",
+   "link": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+   "published_utc": "2026-12-18T11:40:26Z",
+   "time_london": "11:40am",
+   "impact": 1,
+   "cluster": 2
+  },
+  {
+   "source": "MarketWatch",
+   "title": "AI profits are \u2018on steroids,\u2019 and bad news is around the corner if there\u2019s a decline in spending, says famed short seller",
+   "link": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
+   "published_utc": "2026-12-18T11:40:00Z",
+   "time_london": "11:40am",
    "impact": 1,
    "cluster": 1
   },
   {
-   "source": "Yahoo Finance",
-   "title": "Apple and Micron agree $8.5bn deal for US-made memory chips",
-   "link": "https://www.verdict.co.uk/apple-micron-agree-8-5bn-deal/?.tsrc=rss",
-   "published_utc": "2026-12-17T12:52:17Z",
-   "time_london": "12:52pm",
+   "source": "AFP",
+   "title": "Netflix confirms deal for World Cup US broadcasting rights",
+   "link": "https://finance.yahoo.com/media-advertising/articles/netflix-confirms-deal-world-cup-230330555.html?.tsrc=rss",
+   "published_utc": "2026-12-18T07:19:54Z",
+   "time_london": "7:19am",
    "impact": 2,
    "cluster": 1
   },
   {
-   "source": "MT Newswires",
-   "title": "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
-   "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-spacex-anthropic-among-ai-081936961.html?.tsrc=rss",
-   "published_utc": "2026-12-17T08:19:36Z",
-   "time_london": "8:19am",
+   "source": "Investing",
+   "title": "Micron guidance underwhelms; Bank of Japan lifts rates - what\u2019s moving markets",
+   "link": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html?.tsrc=rss",
+   "published_utc": "2026-12-17T21:04:24Z",
+   "time_london": "9:04pm",
    "impact": 3,
-   "cluster": 1
+   "cluster": 11
   }
  ],
  "split": {
   "stories": {
-   "n": 34,
-   "bars3": 3,
+   "n": 29,
+   "bars3": 2,
    "bars2": 1,
-   "bars1": 30,
-   "pct3": 9,
+   "bars1": 26,
+   "pct3": 7,
    "pct2": 3,
-   "pct1": 88
+   "pct1": 90
   },
   "listed": {
    "n": 12,
-   "bars3": 3,
+   "bars3": 2,
    "bars2": 1,
-   "bars1": 8,
-   "pct3": 25,
+   "bars1": 9,
+   "pct3": 17,
    "pct2": 8,
-   "pct1": 67
+   "pct1": 75
   },
   "note": "non-wrap items only: market wraps and movers roundups are excluded"
  },
  "stats": {
-  "fetched": 438,
-  "in_window": 205,
+  "fetched": 410,
+  "in_window": 196,
   "wraps": {
-   "market_wrap": 12,
-   "movers_roundup": 1
+   "market_wrap": 13,
+   "movers_roundup": 0
   },
-  "relevant": 38,
-  "blocked_publisher": 44,
-  "clustered": 4
+  "relevant": 41,
+  "blocked_publisher": 50,
+  "clustered": 12
  },
- "feeds_ok": 23,
+ "feeds_ok": 21,
  "feeds_total": 23,
- "errors": null,
+ "errors": [
+  "Nasdaq aq.com/feed/rssoutbound?category=Markets: ReadTimeout: HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=30)",
+  "Nasdaq com/feed/rssoutbound?category=Technology: ReadTimeout: HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+ ],
  "rules": "news_rules.yaml"
 }
