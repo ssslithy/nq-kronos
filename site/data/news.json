@@ -1,157 +1,157 @@
 {
  "ok": true,
- "generated_utc": "2026-12-18T14:07:40Z",
- "window_start_utc": "2026-12-17T21:00:00Z",
- "window_end_utc": "2026-12-18T14:00:00Z",
+ "generated_utc": "2026-12-21T14:07:55Z",
+ "window_start_utc": "2026-12-18T21:00:00Z",
+ "window_end_utc": "2026-12-21T14:00:00Z",
  "brief": {
   "source": "Yahoo Finance",
-  "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower",
-  "link": "https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1?.tsrc=rss",
-  "published_utc": "2026-12-18T13:15:00Z",
-  "time_london": "1:15pm",
+  "title": "Futures rise as Nvidia and Alphabet fuel Tech rally",
+  "link": "https://finance.yahoo.com/video/futures-rise-as-nvidia-and-alphabet-fuel-tech-rally-135543929.html?.tsrc=rss",
+  "published_utc": "2026-12-21T13:55:43Z",
+  "time_london": "1:55pm",
   "kind": "market_wrap"
  },
  "items": [
   {
-   "source": "CNBC",
-   "title": "Nvidia is making AI cloud providers police their customers\u2019 customers, documents show",
-   "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-   "published_utc": "2026-12-18T13:49:13Z",
-   "time_london": "1:49pm",
+   "source": "Yahoo Finance",
+   "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
+   "link": "https://finance.yahoo.com/markets/article/nvidias-952-billion-day-leads-the-year-that-rewrote-the-record-book-for-one-day-stock-swings-chart-of-the-day-133011498.html?.tsrc=rss",
+   "published_utc": "2026-12-21T13:30:11Z",
+   "time_london": "1:30pm",
    "impact": 1,
    "cluster": 1
   },
   {
    "source": "CNBC",
-   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
-   "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-   "published_utc": "2026-12-18T13:33:23Z",
-   "time_london": "1:33pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "Investing",
-   "title": "Citi cuts Microsoft target on near-term headwinds, says shares attractive for 2027",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/citi-cuts-microsoft-target-near-131514731.html?.tsrc=rss",
-   "published_utc": "2026-12-18T13:15:14Z",
+   "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+   "link": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+   "published_utc": "2026-12-21T13:15:01Z",
    "time_london": "1:15pm",
    "impact": 1,
    "cluster": 1
   },
   {
-   "source": "MT Newswires",
-   "title": "Market Chatter: Netflix, Amazon and Disney Face Potential EU Streaming Rule Changes Targeting UK Production Loophole",
-   "link": "https://finance.yahoo.com/media-advertising/articles/market-chatter-netflix-amazon-disney-125155941.html?.tsrc=rss",
-   "published_utc": "2026-12-18T12:51:55Z",
-   "time_london": "12:51pm",
+   "source": "Bloomberg",
+   "title": "Bitcoin Weakens as AI Stock Rebound Bypasses Digital Assets",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-weakens-ai-stock-rebound-131358479.html?.tsrc=rss",
+   "published_utc": "2026-12-21T13:13:58Z",
+   "time_london": "1:13pm",
    "impact": 1,
    "cluster": 1
   },
   {
    "source": "Yahoo Finance",
-   "title": "Meta Loses High Court Challenge Against Ofcom Over Online Safety Act Fees and Penalties",
-   "link": "https://investorshub.advfn.com/market-news/article/42169/meta-loses-high-court-challenge-against-ofcom-over-online-safety-act-fees-and-penalties?.tsrc=rss",
-   "published_utc": "2026-12-18T12:51:22Z",
-   "time_london": "12:51pm",
+   "title": "RBC warns AI infrastructure spending could be a bubble that pops in 2027",
+   "link": "https://finance.yahoo.com/markets/article/rbc-warns-ai-infrastructure-spending-could-be-a-bubble-that-pops-in-2027-125523250.html?.tsrc=rss",
+   "published_utc": "2026-12-21T12:55:23Z",
+   "time_london": "12:55pm",
    "impact": 1,
-   "cluster": 2
-  },
-  {
-   "source": "CNBC",
-   "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
-   "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
-   "published_utc": "2026-12-18T12:41:17Z",
-   "time_london": "12:41pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "Barron's",
-   "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
-   "link": "https://finance.yahoo.com/m/1ac7f628-c74c-3eb9-afda-23c88476d978/tesla-cybercab-crash-is-a.html?.tsrc=rss",
-   "published_utc": "2026-12-18T12:18:00Z",
-   "time_london": "12:18pm",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
-   "source": "CNBC",
-   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-   "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-   "published_utc": "2026-12-18T12:10:24Z",
-   "time_london": "12:10pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "CNBC",
-   "title": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress",
-   "link": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-   "published_utc": "2026-12-18T11:40:26Z",
-   "time_london": "11:40am",
-   "impact": 1,
-   "cluster": 2
-  },
-  {
-   "source": "MarketWatch",
-   "title": "AI profits are \u2018on steroids,\u2019 and bad news is around the corner if there\u2019s a decline in spending, says famed short seller",
-   "link": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
-   "published_utc": "2026-12-18T11:40:00Z",
-   "time_london": "11:40am",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "AFP",
-   "title": "Netflix confirms deal for World Cup US broadcasting rights",
-   "link": "https://finance.yahoo.com/media-advertising/articles/netflix-confirms-deal-world-cup-230330555.html?.tsrc=rss",
-   "published_utc": "2026-12-18T07:19:54Z",
-   "time_london": "7:19am",
-   "impact": 2,
    "cluster": 1
   },
   {
    "source": "Investing",
-   "title": "Micron guidance underwhelms; Bank of Japan lifts rates - what\u2019s moving markets",
-   "link": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html?.tsrc=rss",
-   "published_utc": "2026-12-17T21:04:24Z",
-   "time_london": "9:04pm",
+   "title": "Holiday-week market watchlist: PCE, thin liquidity, and key S&P 500 levels",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-week-market-watchlist-pce-124306440.html?.tsrc=rss",
+   "published_utc": "2026-12-21T12:43:06Z",
+   "time_london": "12:43pm",
    "impact": 3,
-   "cluster": 11
+   "cluster": 1
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
+   "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+   "published_utc": "2026-12-21T12:24:00Z",
+   "time_london": "12:24pm",
+   "impact": 1,
+   "cluster": 1
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Economic data: GDP, consumer data come this week. Then Santa.",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f89458e6-472d-4232-9a3f-60aeb536c87c&mod=mw_rss_bulletins",
+   "published_utc": "2026-12-21T12:00:50Z",
+   "time_london": "12:00pm",
+   "impact": 1,
+   "cluster": 1
+  },
+  {
+   "source": "CNBC",
+   "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+   "link": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+   "published_utc": "2026-12-21T10:55:35Z",
+   "time_london": "10:55am",
+   "impact": 1,
+   "cluster": 2
+  },
+  {
+   "source": "Investing",
+   "title": "Senate passes AI chip export controls; OpenAI halts model - what\u2019s moving markets",
+   "link": "https://finance.yahoo.com/technology/ai/articles/senate-passes-ai-chip-export-092848429.html?.tsrc=rss",
+   "published_utc": "2026-12-21T09:28:48Z",
+   "time_london": "9:28am",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "CNBC",
+   "title": "Nvidia customer Megaspeed could face further action in Singapore",
+   "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "published_utc": "2026-12-21T03:38:01Z",
+   "time_london": "3:38am",
+   "impact": 1,
+   "cluster": 1
+  },
+  {
+   "source": "CNBC",
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "published_utc": "2026-12-20T20:06:14Z",
+   "time_london": "8:06pm",
+   "impact": 2,
+   "cluster": 1
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "Costco cuts prices after major windfall",
+   "link": "https://www.thestreet.com/retail/costco-cuts-prices-after-tariff-refunds?.tsrc=rss",
+   "published_utc": "2026-12-19T13:03:00Z",
+   "time_london": "1:03pm",
+   "impact": 2,
+   "cluster": 1
   }
  ],
  "split": {
   "stories": {
-   "n": 29,
+   "n": 35,
    "bars3": 2,
-   "bars2": 1,
-   "bars1": 26,
-   "pct3": 7,
-   "pct2": 3,
-   "pct1": 90
+   "bars2": 2,
+   "bars1": 31,
+   "pct3": 6,
+   "pct2": 6,
+   "pct1": 89
   },
   "listed": {
    "n": 12,
    "bars3": 2,
-   "bars2": 1,
-   "bars1": 9,
+   "bars2": 2,
+   "bars1": 8,
    "pct3": 17,
-   "pct2": 8,
-   "pct1": 75
+   "pct2": 17,
+   "pct1": 67
   },
   "note": "non-wrap items only: market wraps and movers roundups are excluded"
  },
  "stats": {
-  "fetched": 410,
-  "in_window": 196,
+  "fetched": 395,
+  "in_window": 215,
   "wraps": {
-   "market_wrap": 13,
+   "market_wrap": 5,
    "movers_roundup": 0
   },
-  "relevant": 41,
-  "blocked_publisher": 50,
-  "clustered": 12
+  "relevant": 36,
+  "blocked_publisher": 63,
+  "clustered": 1
  },
  "feeds_ok": 21,
  "feeds_total": 23,
