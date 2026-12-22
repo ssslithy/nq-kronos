@@ -1,156 +1,147 @@
 {
  "ok": true,
- "generated_utc": "2026-12-21T14:07:55Z",
- "window_start_utc": "2026-12-18T21:00:00Z",
- "window_end_utc": "2026-12-21T14:00:00Z",
+ "generated_utc": "2026-12-22T14:07:39Z",
+ "window_start_utc": "2026-12-21T21:00:00Z",
+ "window_end_utc": "2026-12-22T14:00:00Z",
  "brief": {
   "source": "Yahoo Finance",
-  "title": "Futures rise as Nvidia and Alphabet fuel Tech rally",
-  "link": "https://finance.yahoo.com/video/futures-rise-as-nvidia-and-alphabet-fuel-tech-rally-135543929.html?.tsrc=rss",
-  "published_utc": "2026-12-21T13:55:43Z",
-  "time_london": "1:55pm",
+  "title": "The stock market's Santa Claus rally could finally return after 3 years of coal",
+  "link": "https://finance.yahoo.com/markets/article/the-stock-markets-santa-claus-rally-could-finally-return-after-3-years-of-coal-130650670.html?.tsrc=rss",
+  "published_utc": "2026-12-22T13:06:50Z",
+  "time_london": "1:06pm",
   "kind": "market_wrap"
  },
  "items": [
   {
    "source": "Yahoo Finance",
-   "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
-   "link": "https://finance.yahoo.com/markets/article/nvidias-952-billion-day-leads-the-year-that-rewrote-the-record-book-for-one-day-stock-swings-chart-of-the-day-133011498.html?.tsrc=rss",
-   "published_utc": "2026-12-21T13:30:11Z",
-   "time_london": "1:30pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "CNBC",
-   "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-   "link": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-   "published_utc": "2026-12-21T13:15:01Z",
-   "time_london": "1:15pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Bitcoin Weakens as AI Stock Rebound Bypasses Digital Assets",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-weakens-ai-stock-rebound-131358479.html?.tsrc=rss",
-   "published_utc": "2026-12-21T13:13:58Z",
-   "time_london": "1:13pm",
+   "title": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
+   "link": "https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html?.tsrc=rss",
+   "published_utc": "2026-12-22T13:55:00Z",
+   "time_london": "1:55pm",
    "impact": 1,
    "cluster": 1
   },
   {
    "source": "Yahoo Finance",
-   "title": "RBC warns AI infrastructure spending could be a bubble that pops in 2027",
-   "link": "https://finance.yahoo.com/markets/article/rbc-warns-ai-infrastructure-spending-could-be-a-bubble-that-pops-in-2027-125523250.html?.tsrc=rss",
-   "published_utc": "2026-12-21T12:55:23Z",
-   "time_london": "12:55pm",
+   "title": "Nvidia, Alphabet, and SpaceX turned 2026 into a trillion-dollar soap opera: Chart of the Day",
+   "link": "https://finance.yahoo.com/markets/article/nvidia-alphabet-and-spacex-turned-2026-into-a-trillion-dollar-soap-opera-chart-of-the-day-134109655.html?.tsrc=rss",
+   "published_utc": "2026-12-22T13:41:09Z",
+   "time_london": "1:41pm",
    "impact": 1,
    "cluster": 1
   },
   {
-   "source": "Investing",
-   "title": "Holiday-week market watchlist: PCE, thin liquidity, and key S&P 500 levels",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-week-market-watchlist-pce-124306440.html?.tsrc=rss",
-   "published_utc": "2026-12-21T12:43:06Z",
-   "time_london": "12:43pm",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
-   "source": "MarketWatch",
-   "title": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
-   "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
-   "published_utc": "2026-12-21T12:24:00Z",
-   "time_london": "12:24pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "MarketWatch",
-   "title": "Economic data: GDP, consumer data come this week. Then Santa.",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f89458e6-472d-4232-9a3f-60aeb536c87c&mod=mw_rss_bulletins",
-   "published_utc": "2026-12-21T12:00:50Z",
-   "time_london": "12:00pm",
+   "source": "Yahoo Finance",
+   "title": "Jensen Huang's Nvidia comeback tour comes with a trust problem and a massive business shift",
+   "link": "https://finance.yahoo.com/markets/article/jensen-huangs-nvidia-comeback-tour-comes-with-a-trust-problem-and-a-massive-business-shift-133806880.html?.tsrc=rss",
+   "published_utc": "2026-12-22T13:38:06Z",
+   "time_london": "1:38pm",
    "impact": 1,
    "cluster": 1
   },
   {
    "source": "CNBC",
-   "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-   "link": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-   "published_utc": "2026-12-21T10:55:35Z",
-   "time_london": "10:55am",
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "published_utc": "2026-12-22T12:26:53Z",
+   "time_london": "12:26pm",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Investors are bullish on AI returns \u2014 even as 73% think spending peaks in two years",
+   "link": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
+   "published_utc": "2026-12-22T12:10:00Z",
+   "time_london": "12:10pm",
    "impact": 1,
+   "cluster": 1
+  },
+  {
+   "source": "MT Newswires",
+   "title": "Semiconductor Chip Shares Slide as US House Clears AI Export Control Bill",
+   "link": "https://finance.yahoo.com/technology/articles/semiconductor-chip-shares-slide-us-105100190.html?.tsrc=rss",
+   "published_utc": "2026-12-22T10:51:00Z",
+   "time_london": "10:51am",
+   "impact": 2,
+   "cluster": 1
+  },
+  {
+   "source": "CNBC",
+   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+   "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+   "published_utc": "2026-12-22T08:03:00Z",
+   "time_london": "8:03am",
+   "impact": 1,
+   "cluster": 1
+  },
+  {
+   "source": "Investing",
+   "title": "Asian stocks under pressure as chipmakers retreat on U.S. export curbs",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-chipmakers-retreat-044221495.html?.tsrc=rss",
+   "published_utc": "2026-12-22T04:42:21Z",
+   "time_london": "4:42am",
+   "impact": 2,
+   "cluster": 1
+  },
+  {
+   "source": "Benzinga",
+   "title": "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe\u2019s Ire: \u2018Unnecessary And Ill-Advised\u2019",
+   "link": "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html?.tsrc=rss",
+   "published_utc": "2026-12-22T02:07:42Z",
+   "time_london": "2:07am",
+   "impact": 2,
+   "cluster": 1
+  },
+  {
+   "source": "CNBC",
+   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+   "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "published_utc": "2026-12-22T00:32:05Z",
+   "time_london": "12:32am",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "CNBC",
+   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "published_utc": "2026-12-21T22:08:11Z",
+   "time_london": "10:08pm",
+   "impact": 2,
    "cluster": 2
-  },
-  {
-   "source": "Investing",
-   "title": "Senate passes AI chip export controls; OpenAI halts model - what\u2019s moving markets",
-   "link": "https://finance.yahoo.com/technology/ai/articles/senate-passes-ai-chip-export-092848429.html?.tsrc=rss",
-   "published_utc": "2026-12-21T09:28:48Z",
-   "time_london": "9:28am",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
-   "source": "CNBC",
-   "title": "Nvidia customer Megaspeed could face further action in Singapore",
-   "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-   "published_utc": "2026-12-21T03:38:01Z",
-   "time_london": "3:38am",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "CNBC",
-   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "published_utc": "2026-12-20T20:06:14Z",
-   "time_london": "8:06pm",
-   "impact": 2,
-   "cluster": 1
-  },
-  {
-   "source": "Yahoo Finance",
-   "title": "Costco cuts prices after major windfall",
-   "link": "https://www.thestreet.com/retail/costco-cuts-prices-after-tariff-refunds?.tsrc=rss",
-   "published_utc": "2026-12-19T13:03:00Z",
-   "time_london": "1:03pm",
-   "impact": 2,
-   "cluster": 1
   }
  ],
  "split": {
   "stories": {
-   "n": 35,
+   "n": 18,
    "bars3": 2,
-   "bars2": 2,
-   "bars1": 31,
-   "pct3": 6,
-   "pct2": 6,
-   "pct1": 89
+   "bars2": 4,
+   "bars1": 12,
+   "pct3": 11,
+   "pct2": 22,
+   "pct1": 67
   },
   "listed": {
-   "n": 12,
+   "n": 11,
    "bars3": 2,
-   "bars2": 2,
-   "bars1": 8,
-   "pct3": 17,
-   "pct2": 17,
-   "pct1": 67
+   "bars2": 4,
+   "bars1": 5,
+   "pct3": 18,
+   "pct2": 36,
+   "pct1": 45
   },
   "note": "non-wrap items only: market wraps and movers roundups are excluded"
  },
  "stats": {
-  "fetched": 395,
-  "in_window": 215,
+  "fetched": 394,
+  "in_window": 181,
   "wraps": {
-   "market_wrap": 5,
+   "market_wrap": 6,
    "movers_roundup": 0
   },
-  "relevant": 36,
-  "blocked_publisher": 63,
+  "relevant": 19,
+  "blocked_publisher": 51,
   "clustered": 1
  },
  "feeds_ok": 21,
