@@ -1,148 +1,157 @@
 {
  "ok": true,
- "generated_utc": "2026-12-22T14:07:39Z",
- "window_start_utc": "2026-12-21T21:00:00Z",
- "window_end_utc": "2026-12-22T14:00:00Z",
+ "generated_utc": "2026-12-23T14:07:33Z",
+ "window_start_utc": "2026-12-22T21:00:00Z",
+ "window_end_utc": "2026-12-23T14:00:00Z",
  "brief": {
-  "source": "Yahoo Finance",
-  "title": "The stock market's Santa Claus rally could finally return after 3 years of coal",
-  "link": "https://finance.yahoo.com/markets/article/the-stock-markets-santa-claus-rally-could-finally-return-after-3-years-of-coal-130650670.html?.tsrc=rss",
-  "published_utc": "2026-12-22T13:06:50Z",
-  "time_london": "1:06pm",
+  "source": "Investing",
+  "title": "TSX futures edge higher ahead of key U.S. inflation data",
+  "link": "https://finance.yahoo.com/economy/policy/articles/tsx-futures-edge-higher-ahead-131212851.html?.tsrc=rss",
+  "published_utc": "2026-12-23T13:12:12Z",
+  "time_london": "1:12pm",
   "kind": "market_wrap"
  },
  "items": [
   {
-   "source": "Yahoo Finance",
-   "title": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
-   "link": "https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html?.tsrc=rss",
-   "published_utc": "2026-12-22T13:55:00Z",
-   "time_london": "1:55pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "Yahoo Finance",
-   "title": "Nvidia, Alphabet, and SpaceX turned 2026 into a trillion-dollar soap opera: Chart of the Day",
-   "link": "https://finance.yahoo.com/markets/article/nvidia-alphabet-and-spacex-turned-2026-into-a-trillion-dollar-soap-opera-chart-of-the-day-134109655.html?.tsrc=rss",
-   "published_utc": "2026-12-22T13:41:09Z",
+   "source": "MarketWatch",
+   "title": "Cheaper gas eased inflation in November, but price pressures linger",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5c77e865-bc03-4a98-b680-edbf8b985b14&mod=mw_rss_bulletins",
+   "published_utc": "2026-12-23T13:41:01Z",
    "time_london": "1:41pm",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+   "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+   "published_utc": "2026-12-23T13:36:00Z",
+   "time_london": "1:36pm",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Elon Musk\u2019s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn\u2019t celebrating yet.",
+   "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
+   "published_utc": "2026-12-23T12:20:00Z",
+   "time_london": "12:20pm",
    "impact": 1,
    "cluster": 1
   },
   {
+   "source": "Investing",
+   "title": "Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/erste-upgrades-broadcom-spacex-inditex-120750584.html?.tsrc=rss",
+   "published_utc": "2026-12-23T12:07:50Z",
+   "time_london": "12:07pm",
+   "impact": 2,
+   "cluster": 1
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump reportedly warns AI chip export curbs risk \u2018large-scale trade war\u2019",
+   "link": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+   "published_utc": "2026-12-23T11:06:44Z",
+   "time_london": "11:06am",
+   "impact": 2,
+   "cluster": 1
+  },
+  {
    "source": "Yahoo Finance",
-   "title": "Jensen Huang's Nvidia comeback tour comes with a trust problem and a massive business shift",
-   "link": "https://finance.yahoo.com/markets/article/jensen-huangs-nvidia-comeback-tour-comes-with-a-trust-problem-and-a-massive-business-shift-133806880.html?.tsrc=rss",
-   "published_utc": "2026-12-22T13:38:06Z",
-   "time_london": "1:38pm",
-   "impact": 1,
+   "title": "Congress Passed a Bill Meant to Tighten Export Controls of Tech. Company Stocks Are Feeling It.",
+   "link": "https://www.ibtimes.com/house-passes-match-act-ai-chip-export-controls-3811209?.tsrc=rss",
+   "published_utc": "2026-12-23T11:05:01Z",
+   "time_london": "11:05am",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "MT Newswires",
+   "title": "Waymo Faces Possible $2.5 Million California Fine Over Unaccompanied Minor Riders",
+   "link": "https://finance.yahoo.com/technology/articles/waymo-faces-possible-2-5-094801744.html?.tsrc=rss",
+   "published_utc": "2026-12-23T09:48:01Z",
+   "time_london": "9:48am",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "Investing",
+   "title": "Trump on chip-export controls; PCE data ahead - what\u2019s moving markets",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html?.tsrc=rss",
+   "published_utc": "2026-12-23T09:28:23Z",
+   "time_london": "9:28am",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "Benzinga",
+   "title": "Nvidia\u2019s Chip Smuggling Problem Takes a Troubling Turn as US Intelligence Uncovers Iran, China Links: Report",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-smuggling-problem-takes-072415070.html?.tsrc=rss",
+   "published_utc": "2026-12-23T07:24:15Z",
+   "time_london": "7:24am",
+   "impact": 2,
+   "cluster": 1
+  },
+  {
+   "source": "Investing",
+   "title": "U.S. stock futures stabilize with key inflation report ahead",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html?.tsrc=rss",
+   "published_utc": "2026-12-23T00:58:01Z",
+   "time_london": "12:58am",
+   "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
+   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "published_utc": "2026-12-22T22:38:03Z",
+   "time_london": "10:38pm",
+   "impact": 2,
    "cluster": 1
   },
   {
    "source": "CNBC",
    "title": "Chip stocks fall after House passes bill tightening AI export controls",
    "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "published_utc": "2026-12-22T12:26:53Z",
-   "time_london": "12:26pm",
+   "published_utc": "2026-12-22T21:20:19Z",
+   "time_london": "9:20pm",
    "impact": 3,
    "cluster": 1
-  },
-  {
-   "source": "MarketWatch",
-   "title": "Investors are bullish on AI returns \u2014 even as 73% think spending peaks in two years",
-   "link": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
-   "published_utc": "2026-12-22T12:10:00Z",
-   "time_london": "12:10pm",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "MT Newswires",
-   "title": "Semiconductor Chip Shares Slide as US House Clears AI Export Control Bill",
-   "link": "https://finance.yahoo.com/technology/articles/semiconductor-chip-shares-slide-us-105100190.html?.tsrc=rss",
-   "published_utc": "2026-12-22T10:51:00Z",
-   "time_london": "10:51am",
-   "impact": 2,
-   "cluster": 1
-  },
-  {
-   "source": "CNBC",
-   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-   "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-   "published_utc": "2026-12-22T08:03:00Z",
-   "time_london": "8:03am",
-   "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "Investing",
-   "title": "Asian stocks under pressure as chipmakers retreat on U.S. export curbs",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-chipmakers-retreat-044221495.html?.tsrc=rss",
-   "published_utc": "2026-12-22T04:42:21Z",
-   "time_london": "4:42am",
-   "impact": 2,
-   "cluster": 1
-  },
-  {
-   "source": "Benzinga",
-   "title": "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe\u2019s Ire: \u2018Unnecessary And Ill-Advised\u2019",
-   "link": "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html?.tsrc=rss",
-   "published_utc": "2026-12-22T02:07:42Z",
-   "time_london": "2:07am",
-   "impact": 2,
-   "cluster": 1
-  },
-  {
-   "source": "CNBC",
-   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-   "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-   "published_utc": "2026-12-22T00:32:05Z",
-   "time_london": "12:32am",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
-   "source": "CNBC",
-   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-   "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "published_utc": "2026-12-21T22:08:11Z",
-   "time_london": "10:08pm",
-   "impact": 2,
-   "cluster": 2
   }
  ],
  "split": {
   "stories": {
-   "n": 18,
-   "bars3": 2,
+   "n": 22,
+   "bars3": 7,
    "bars2": 4,
-   "bars1": 12,
-   "pct3": 11,
-   "pct2": 22,
-   "pct1": 67
+   "bars1": 11,
+   "pct3": 32,
+   "pct2": 18,
+   "pct1": 50
   },
   "listed": {
-   "n": 11,
-   "bars3": 2,
+   "n": 12,
+   "bars3": 7,
    "bars2": 4,
-   "bars1": 5,
-   "pct3": 18,
-   "pct2": 36,
-   "pct1": 45
+   "bars1": 1,
+   "pct3": 58,
+   "pct2": 33,
+   "pct1": 8
   },
   "note": "non-wrap items only: market wraps and movers roundups are excluded"
  },
  "stats": {
-  "fetched": 394,
-  "in_window": 181,
+  "fetched": 408,
+  "in_window": 180,
   "wraps": {
-   "market_wrap": 6,
+   "market_wrap": 10,
    "movers_roundup": 0
   },
-  "relevant": 19,
-  "blocked_publisher": 51,
-  "clustered": 1
+  "relevant": 22,
+  "blocked_publisher": 48,
+  "clustered": 0
  },
  "feeds_ok": 21,
  "feeds_total": 23,
