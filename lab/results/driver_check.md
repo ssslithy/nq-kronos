@@ -1,23 +1,23 @@
 # Driver check: did the morning snapshot catch what moved NQ by the close?
 
-22 trading days with a morning snapshot (2pm London; 1pm until 13 Nov 2026) and closing wraps (2026-11-10 – 2026-12-21). Drivers = companies and themes named in the day's closing market wraps; caught = also named in the snapshot's news items, the morning brief, or a Since-US-close cell. For review only: no rule is changed automatically.
+23 trading days with a morning snapshot (2pm London; 1pm until 13 Nov 2026) and closing wraps (2026-11-10 – 2026-12-22). Drivers = companies and themes named in the day's closing market wraps; caught = also named in the snapshot's news items, the morning brief, or a Since-US-close cell. For review only: no rule is changed automatically.
 
-**Caught by the snapshot: 89 of 136 drivers (65%).**
+**Caught by the snapshot: 94 of 142 drivers (66%).**
 
 | driver | named at the close (days) | caught by the snapshot | missed |
 |---|--:|--:|--:|
-| Nvidia | 21 | 21 | 0 |
-| ai_chips | 21 | 20 | 1 |
+| Nvidia | 22 | 22 | 0 |
+| ai_chips | 22 | 21 | 1 |
 | earnings | 13 | 9 | 4 |
-| inflation | 7 | 5 | 2 |
+| inflation | 8 | 5 | 3 |
 | Tesla | 7 | 4 | 3 |
 | fed | 6 | 4 | 2 |
+| china | 6 | 6 | 0 |
 | amd | 5 | 2 | 3 |
-| china | 5 | 5 | 0 |
+| Amazon | 5 | 2 | 3 |
 | Broadcom | 5 | 1 | 4 |
+| tariffs | 5 | 4 | 1 |
 | Alphabet | 4 | 1 | 3 |
-| Amazon | 4 | 1 | 3 |
-| tariffs | 4 | 3 | 1 |
 | micron | 4 | 2 | 2 |
 | yields | 3 | 1 | 2 |
 | Microsoft | 3 | 3 | 0 |
