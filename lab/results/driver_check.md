@@ -1,18 +1,18 @@
 # Driver check: did the morning snapshot catch what moved NQ by the close?
 
-23 trading days with a morning snapshot (2pm London; 1pm until 13 Nov 2026) and closing wraps (2026-11-10 – 2026-12-22). Drivers = companies and themes named in the day's closing market wraps; caught = also named in the snapshot's news items, the morning brief, or a Since-US-close cell. For review only: no rule is changed automatically.
+24 trading days with a morning snapshot (2pm London; 1pm until 13 Nov 2026) and closing wraps (2026-11-10 – 2026-12-23). Drivers = companies and themes named in the day's closing market wraps; caught = also named in the snapshot's news items, the morning brief, or a Since-US-close cell. For review only: no rule is changed automatically.
 
-**Caught by the snapshot: 94 of 142 drivers (66%).**
+**Caught by the snapshot: 97 of 145 drivers (67%).**
 
 | driver | named at the close (days) | caught by the snapshot | missed |
 |---|--:|--:|--:|
-| Nvidia | 22 | 22 | 0 |
-| ai_chips | 22 | 21 | 1 |
+| Nvidia | 23 | 23 | 0 |
+| ai_chips | 23 | 22 | 1 |
 | earnings | 13 | 9 | 4 |
 | inflation | 8 | 5 | 3 |
 | Tesla | 7 | 4 | 3 |
+| china | 7 | 7 | 0 |
 | fed | 6 | 4 | 2 |
-| china | 6 | 6 | 0 |
 | amd | 5 | 2 | 3 |
 | Amazon | 5 | 2 | 3 |
 | Broadcom | 5 | 1 | 4 |
