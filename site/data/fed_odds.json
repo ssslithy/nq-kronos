@@ -1,5 +1,5 @@
 {
  "ok": false,
- "generated_utc": "2026-12-28T14:08:01Z",
- "error": "HTTPError: 410 Client Error: Gone for url: https://clob.polymarket.com/prices-history?market=45053521911672808043600263178798111402897730682087979734684574823004307023433&startTs=1798390800&endTs=1798466400&fidelity=60"
+ "generated_utc": "2026-12-29T14:07:30Z",
+ "error": "HTTPError: 410 Client Error: Gone for url: https://clob.polymarket.com/prices-history?market=45053521911672808043600263178798111402897730682087979734684574823004307023433&startTs=1798444800&endTs=1798552800&fidelity=60"
 }
