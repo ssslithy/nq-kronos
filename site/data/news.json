@@ -1,138 +1,156 @@
 {
  "ok": true,
- "generated_utc": "2026-12-29T14:07:30Z",
- "window_start_utc": "2026-12-28T21:00:00Z",
- "window_end_utc": "2026-12-29T14:00:00Z",
+ "generated_utc": "2026-12-30T14:07:29Z",
+ "window_start_utc": "2026-12-29T21:00:00Z",
+ "window_end_utc": "2026-12-30T14:00:00Z",
  "brief": {
   "source": "MT Newswires",
-  "title": "Stock Futures Fall as Investors Assess Renewed Geopolitical Tensions",
-  "link": "https://finance.yahoo.com/markets/articles/stock-futures-fall-investors-assess-123722585.html?.tsrc=rss",
-  "published_utc": "2026-12-29T12:37:22Z",
-  "time_london": "12:37pm",
+  "title": "Update: US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes",
+  "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-134918708.html?.tsrc=rss",
+  "published_utc": "2026-12-30T13:49:18Z",
+  "time_london": "1:49pm",
   "kind": "market_wrap"
  },
  "items": [
   {
    "source": "MarketWatch",
-   "title": "Stocks bounce back from premarket lows as Treasury yields retreat \u2014 follow live",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d5639afd-7f11-42b7-8be1-d379ad96c072&mod=mw_rss_bulletins",
-   "published_utc": "2026-12-29T13:43:04Z",
-   "time_london": "1:43pm",
-   "impact": 3,
-   "cluster": 1
-  },
-  {
-   "source": "Yahoo Finance",
-   "title": "EXCLUSIVE: \u2018It\u2019s Been All Nvidia\u2019 \u2014 but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64473379/nvidia-ai-chip-alternatives-axe?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-   "published_utc": "2026-12-29T13:03:23Z",
-   "time_london": "1:03pm",
+   "title": "Economic calendar: We\u2019ll learn at 2 what was said at this month\u2019s Fed meeting",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&mod=mw_rss_bulletins",
+   "published_utc": "2026-12-30T13:52:06Z",
+   "time_london": "1:52pm",
    "impact": 1,
    "cluster": 1
   },
   {
-   "source": "Investing",
-   "title": "Apple near-term technical outlook: neutral momentum at a key decision point",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-near-term-technical-outlook-130150263.html?.tsrc=rss",
-   "published_utc": "2026-12-29T13:01:50Z",
-   "time_london": "1:01pm",
+   "source": "Benzinga",
+   "title": "EXCLUSIVE: Michael Burry Says the AI Bubble Has Burst, but This Cloud CEO Says Demand Is \u2018Insatiable\u2019",
+   "link": "https://finance.yahoo.com/technology/ai/articles/exclusive-michael-burry-says-ai-130737574.html?.tsrc=rss",
+   "published_utc": "2026-12-30T13:07:37Z",
+   "time_london": "1:07pm",
    "impact": 1,
    "cluster": 1
   },
   {
    "source": "Yahoo Finance",
-   "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
-   "link": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html?.tsrc=rss",
-   "published_utc": "2026-12-29T12:36:58Z",
-   "time_london": "12:36pm",
+   "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+   "link": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html?.tsrc=rss",
+   "published_utc": "2026-12-30T12:59:58Z",
+   "time_london": "12:59pm",
    "impact": 1,
    "cluster": 1
-  },
-  {
-   "source": "MT Newswires",
-   "title": "Tesla Faces NHTSA Engineering Probe Over Electronic Door Handle Malfunctions",
-   "link": "https://finance.yahoo.com/technology/articles/tesla-faces-nhtsa-engineering-probe-101537280.html?.tsrc=rss",
-   "published_utc": "2026-12-29T10:15:37Z",
-   "time_london": "10:15am",
-   "impact": 3,
-   "cluster": 4
   },
   {
    "source": "Investing",
-   "title": "U.S. judge closes $40 million fund from Musk, Tesla SEC settlement",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/u-judge-closes-40-million-050806149.html?.tsrc=rss",
-   "published_utc": "2026-12-29T05:08:06Z",
-   "time_london": "5:08am",
+   "title": "Cybersecurity stocks rise premarket as AI-driven attacks escalate",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-rise-premarket-ai-122451428.html?.tsrc=rss",
+   "published_utc": "2026-12-30T12:24:51Z",
+   "time_london": "12:24pm",
    "impact": 1,
    "cluster": 1
   },
   {
-   "source": "CNBC",
-   "title": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to test",
-   "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-   "published_utc": "2026-12-29T04:42:42Z",
-   "time_london": "4:42am",
+   "source": "Yahoo Finance",
+   "title": "Tesla is on the cusp of record annual sales after 2 years of declines",
+   "link": "https://finance.yahoo.com/technology/article/tesla-is-on-the-cusp-of-record-annual-sales-after-2-years-of-declines-120000552.html?.tsrc=rss",
+   "published_utc": "2026-12-30T12:00:00Z",
+   "time_london": "12:00pm",
    "impact": 1,
-   "cluster": 1
-  },
-  {
-   "source": "CNBC",
-   "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-   "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-   "published_utc": "2026-12-29T03:44:43Z",
-   "time_london": "3:44am",
-   "impact": 2,
    "cluster": 1
   },
   {
    "source": "MarketWatch",
-   "title": "Trump says the Fed is America\u2019s biggest enemy. Why he can\u2019t stop rate hikes.",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9844f27c-c560-4d05-acee-2939ac35cb78&mod=mw_rss_bulletins",
-   "published_utc": "2026-12-28T21:35:34Z",
-   "time_london": "9:35pm",
+   "title": "The SpaceX \u2018safety net\u2019 is gone. Now Tesla has to turn hype into reality.",
+   "link": "https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories",
+   "published_utc": "2026-12-30T12:00:00Z",
+   "time_london": "12:00pm",
+   "impact": 1,
+   "cluster": 2
+  },
+  {
+   "source": "MarketWatch",
+   "title": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
+   "link": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+   "published_utc": "2026-12-30T11:47:00Z",
+   "time_london": "11:47am",
    "impact": 3,
    "cluster": 1
   },
   {
-   "source": "Yahoo Finance",
-   "title": "Stocks Settle Lower on US-China Tensions and US Strike on Cuba",
-   "link": "https://www.barchart.com/story/news/9458115/stocks-settle-lower-on-us-china-tensions-and-us-strike-on-cuba?.tsrc=rss",
-   "published_utc": "2026-12-28T21:34:22Z",
-   "time_london": "9:34pm",
+   "source": "CNBC",
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "published_utc": "2026-12-30T10:58:44Z",
+   "time_london": "10:58am",
+   "impact": 1,
+   "cluster": 3
+  },
+  {
+   "source": "Investing",
+   "title": "Fed minutes, AI financing and cyberattacks - what\u2019s moving markets",
+   "link": "https://finance.yahoo.com/markets/articles/fed-minutes-ai-financing-cyberattacks-093439242.html?.tsrc=rss",
+   "published_utc": "2026-12-30T09:34:39Z",
+   "time_london": "9:34am",
    "impact": 3,
+   "cluster": 1
+  },
+  {
+   "source": "Benzinga",
+   "title": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: \u2018Big Corporations Are Scamming You\u2019",
+   "link": "https://finance.yahoo.com/economy/policy/articles/elizabeth-warren-slams-amazon-other-003006968.html?.tsrc=rss",
+   "published_utc": "2026-12-30T00:30:06Z",
+   "time_london": "12:30am",
+   "impact": 2,
+   "cluster": 1
+  },
+  {
+   "source": "CNBC",
+   "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+   "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+   "published_utc": "2026-12-29T21:53:43Z",
+   "time_london": "9:53pm",
+   "impact": 1,
+   "cluster": 1
+  },
+  {
+   "source": "CNBC",
+   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "published_utc": "2026-12-29T21:08:46Z",
+   "time_london": "9:08pm",
+   "impact": 1,
    "cluster": 1
   }
  ],
  "split": {
   "stories": {
-   "n": 14,
-   "bars3": 4,
+   "n": 20,
+   "bars3": 2,
    "bars2": 1,
-   "bars1": 9,
-   "pct3": 29,
-   "pct2": 7,
-   "pct1": 64
+   "bars1": 17,
+   "pct3": 10,
+   "pct2": 5,
+   "pct1": 85
   },
   "listed": {
-   "n": 10,
-   "bars3": 4,
+   "n": 12,
+   "bars3": 2,
    "bars2": 1,
-   "bars1": 5,
-   "pct3": 40,
-   "pct2": 10,
-   "pct1": 50
+   "bars1": 9,
+   "pct3": 17,
+   "pct2": 8,
+   "pct1": 75
   },
   "note": "non-wrap items only: market wraps and movers roundups are excluded"
  },
  "stats": {
-  "fetched": 416,
-  "in_window": 161,
+  "fetched": 406,
+  "in_window": 184,
   "wraps": {
-   "market_wrap": 2,
-   "movers_roundup": 0
+   "market_wrap": 6,
+   "movers_roundup": 1
   },
-  "relevant": 17,
-  "blocked_publisher": 49,
+  "relevant": 23,
+  "blocked_publisher": 54,
   "clustered": 3
  },
  "feeds_ok": 21,
