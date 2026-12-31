@@ -3314,5 +3314,5 @@
  "generated_utc": "2026-12-30T14:07:56Z",
  "forecast_time_utc": "2026-12-30T14:00:00Z",
  "next_forecast_utc": "2026-12-31T14:00:00Z",
- "stale": false
+ "stale": true
 }
