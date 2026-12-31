@@ -1,6 +1,6 @@
 {
  "ok": false,
- "checked_utc": "2026-12-31T14:07:51Z",
+ "checked_utc": "2026-12-31T14:22:29Z",
  "error": "DataError: 497 tradable hours missing in the last 512 bars (> 10); first: 2026-11-29 23:30 UTC",
  "stale": true,
  "forecast_origin_utc": "2026-12-30T13:00:00+00:00"
